@@ -1,0 +1,2747 @@
+{
+ "versione": 1,
+ "data": "2026-12-25",
+ "cpu": [
+  {
+   "id": "i4004",
+   "nome": "Intel 4004",
+   "prod": "Intel",
+   "anno": 1971,
+   "bit": 4,
+   "arch": "MCS-4",
+   "clock": "740 kHz",
+   "mhz": 0.74,
+   "transistor": 2300,
+   "processo": "10 µm pMOS",
+   "core": "1",
+   "zoccolo": "DIP-16",
+   "dmips": 0.092,
+   "dmips_nota": "MIPS, non Dhrystone / not Dhrystone",
+   "usata_it": "Calcolatrice Busicom 141-PF",
+   "usata_en": "Busicom 141-PF calculator",
+   "it": "Il primo microprocessore commerciale su un solo chip. Nacque per una calcolatrice giapponese; il progetto fisico è dell'italiano Federico Faggin, vicentino, che incise le proprie iniziali F.F. sul silicio.",
+   "en": "The first commercial single-chip microprocessor. It was born for a Japanese calculator; the physical design is by Italian engineer Federico Faggin, who etched his initials F.F. on the silicon.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "i8008",
+   "nome": "Intel 8008",
+   "prod": "Intel",
+   "anno": 1972,
+   "bit": 8,
+   "arch": "8008",
+   "clock": "500–800 kHz",
+   "mhz": 0.8,
+   "transistor": 3500,
+   "processo": "10 µm pMOS",
+   "core": "1",
+   "zoccolo": "DIP-18",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "Mark-8, Micral N, SCELBI-8H",
+   "usata_en": "Mark-8, Micral N, SCELBI-8H",
+   "it": "Il primo microprocessore a 8 bit, nato da una commessa di Datapoint per il terminale 2200. Il suo set di istruzioni è l'antenato diretto dell'x86.",
+   "en": "The first 8-bit microprocessor, born from a Datapoint order for the 2200 terminal. Its instruction set is the direct ancestor of x86.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "i8080",
+   "nome": "Intel 8080",
+   "prod": "Intel",
+   "anno": 1974,
+   "bit": 8,
+   "arch": "8080",
+   "clock": "2 MHz",
+   "mhz": 2.0,
+   "transistor": 6000,
+   "processo": "6 µm nMOS",
+   "core": "1",
+   "zoccolo": "DIP-40",
+   "dmips": 0.29,
+   "dmips_nota": "MIPS, non Dhrystone / not Dhrystone",
+   "usata_it": "Altair 8800, IMSAI 8080, Space Invaders (cabinato)",
+   "usata_en": "Altair 8800, IMSAI 8080, Space Invaders (arcade)",
+   "it": "La CPU dell'Altair 8800, il kit che nel 1975 accese la rivoluzione del personal computer e per il quale Bill Gates e Paul Allen scrissero il loro primo BASIC. Su di essa nacque il CP/M.",
+   "en": "The CPU of the Altair 8800, the 1975 kit that sparked the personal computer revolution and for which Bill Gates and Paul Allen wrote their first BASIC. CP/M was born on it.",
+   "difetti_it": "Richiede tre tensioni di alimentazione (+5, −5 e +12 V) e chip di supporto esterni per clock e controllo del bus.",
+   "difetti_en": "Needs three supply voltages (+5, −5 and +12 V) and external support chips for clock and bus control."
+  },
+  {
+   "id": "m6800",
+   "nome": "Motorola 6800",
+   "prod": "Motorola",
+   "anno": 1974,
+   "bit": 8,
+   "arch": "6800",
+   "clock": "1 MHz",
+   "mhz": 1.0,
+   "transistor": 4100,
+   "processo": "6 µm nMOS",
+   "core": "1",
+   "zoccolo": "DIP-40",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "Altair 680, SWTPC 6800",
+   "usata_en": "Altair 680, SWTPC 6800",
+   "it": "Il rivale dell'8080, con alimentazione singola a 5 V. Costava 360 dollari: parte dei suoi progettisti, guidati da Chuck Peddle, lasciò Motorola per creare alla MOS Technology un'alternativa da 25 dollari, il 6502.",
+   "en": "The 8080's rival, with a single 5 V supply. It cost 360 dollars: some of its designers, led by Chuck Peddle, left Motorola to create a 25-dollar alternative at MOS Technology, the 6502.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "mos6502",
+   "nome": "MOS 6502",
+   "prod": "MOS Technology",
+   "anno": 1975,
+   "bit": 8,
+   "arch": "6502",
+   "clock": "1–2 MHz",
+   "mhz": 1.0,
+   "transistor": 3510,
+   "processo": "8 µm nMOS",
+   "core": "1",
+   "zoccolo": "DIP-40",
+   "dmips": 0.43,
+   "dmips_nota": "a 1 MHz / at 1 MHz",
+   "usata_it": "Apple II, Commodore PET e VIC-20, Atari 800, BBC Micro, Nintendo NES (variante Ricoh)",
+   "usata_en": "Apple II, Commodore PET and VIC-20, Atari 800, BBC Micro, Nintendo NES (Ricoh variant)",
+   "it": "Presentato a 25 dollari quando i concorrenti ne costavano oltre 150, rese possibile il computer per tutti. Poche istruzioni, ma eseguite con un'efficienza che ha fatto scuola.",
+   "en": "Launched at 25 dollars when competitors cost over 150, it made the computer for everyone possible. Few instructions, but executed with an efficiency that set the standard.",
+   "difetti_it": "Nelle versioni NMOS il salto indiretto JMP ($xxFF) legge il byte alto dalla pagina sbagliata. I codici operativi non documentati, sfruttati da molti giochi e demo, non esistono sulle versioni CMOS (65C02, 65CE02): è una delle cause di incompatibilità del Commodore 65 in modalità C64.",
+   "difetti_en": "On NMOS versions the indirect jump JMP ($xxFF) reads the high byte from the wrong page. The undocumented opcodes, used by many games and demos, do not exist on CMOS versions (65C02, 65CE02): one of the reasons the Commodore 65 is not fully compatible in C64 mode."
+  },
+  {
+   "id": "z80",
+   "nome": "Zilog Z80",
+   "prod": "Zilog",
+   "anno": 1976,
+   "bit": 8,
+   "arch": "Z80",
+   "clock": "2,5–4 MHz",
+   "mhz": 4.0,
+   "transistor": 8500,
+   "processo": "4 µm nMOS",
+   "core": "1",
+   "zoccolo": "DIP-40",
+   "dmips": 0.58,
+   "dmips_nota": "Z80A a 4 MHz, non Dhrystone / Z80A at 4 MHz, not Dhrystone",
+   "usata_it": "ZX Spectrum, MSX, Amstrad CPC, TRS-80, sistemi CP/M, Commodore 128 (seconda CPU)",
+   "usata_en": "ZX Spectrum, MSX, Amstrad CPC, TRS-80, CP/M systems, Commodore 128 (second CPU)",
+   "it": "Progettato da Federico Faggin e Masatoshi Shima dopo l'uscita da Intel: compatibile con l'8080 ma più potente e più facile da usare, con il rinfresco delle RAM dinamiche integrato. Zilog ne ha cessato la produzione solo nel 2024, dopo 48 anni.",
+   "en": "Designed by Federico Faggin and Masatoshi Shima after leaving Intel: 8080-compatible but more powerful and easier to use, with built-in dynamic RAM refresh. Zilog ended production only in 2024, after 48 years.",
+   "difetti_it": "Istruzioni e flag non documentati (IXH/IXL, bit 3 e 5 del registro F) si comportano in modo diverso su cloni e versioni CMOS: per esempio OUT (C),0 scrive 255 sugli Z80 CMOS.",
+   "difetti_en": "Undocumented instructions and flags (IXH/IXL, bits 3 and 5 of F) behave differently on clones and CMOS versions: for example OUT (C),0 writes 255 on CMOS Z80s."
+  },
+  {
+   "id": "m6809",
+   "nome": "Motorola 6809",
+   "prod": "Motorola",
+   "anno": 1978,
+   "bit": 8,
+   "arch": "6809",
+   "clock": "1–2 MHz",
+   "mhz": 1.0,
+   "transistor": 9000,
+   "processo": "nMOS",
+   "core": "1",
+   "zoccolo": "DIP-40",
+   "dmips": 0.42,
+   "dmips_nota": "a 1 MHz / at 1 MHz",
+   "usata_it": "Tandy Color Computer, Dragon 32/64, Vectrex",
+   "usata_en": "Tandy Color Computer, Dragon 32/64, Vectrex",
+   "it": "Spesso considerato il più elegante degli 8 bit: due accumulatori unibili in un registro a 16 bit, due stack, codice rilocabile e moltiplicazione in hardware.",
+   "en": "Often regarded as the most elegant 8-bit CPU: two accumulators that join into a 16-bit register, two stacks, position-independent code and a hardware multiply.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "i8086",
+   "nome": "Intel 8086",
+   "prod": "Intel",
+   "anno": 1978,
+   "bit": 16,
+   "arch": "x86",
+   "clock": "5–10 MHz",
+   "mhz": 5.0,
+   "transistor": 29000,
+   "processo": "3 µm nMOS",
+   "core": "1",
+   "zoccolo": "DIP-40",
+   "dmips": 0.33,
+   "dmips_nota": "a 5 MHz / at 5 MHz",
+   "usata_it": "Olivetti M24, IBM PS/2 Model 30, Compaq Deskpro",
+   "usata_en": "Olivetti M24, IBM PS/2 Model 30, Compaq Deskpro",
+   "it": "Il capostipite dell'architettura x86, progettato in circa due anni come soluzione provvisoria in attesa dell'ambizioso iAPX 432. Il provvisorio dura da quasi mezzo secolo: ogni PC attuale si avvia ancora in una modalità compatibile con lui.",
+   "en": "The founder of the x86 architecture, designed in about two years as a stopgap while waiting for the ambitious iAPX 432. The stopgap has lasted almost half a century: every current PC still boots in a mode compatible with it.",
+   "difetti_it": "La memoria a segmenti da 64 KB e il limite di 1 MB hanno condizionato il software per vent'anni.",
+   "difetti_en": "The 64 KB segmented memory and the 1 MB limit shaped software for twenty years."
+  },
+  {
+   "id": "i8088",
+   "nome": "Intel 8088",
+   "prod": "Intel",
+   "anno": 1979,
+   "bit": 16,
+   "arch": "x86",
+   "clock": "4,77–10 MHz",
+   "mhz": 4.77,
+   "transistor": 29000,
+   "processo": "3 µm nMOS",
+   "core": "1",
+   "zoccolo": "DIP-40",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "IBM PC, IBM XT e i primi cloni",
+   "usata_en": "IBM PC, IBM XT and the first clones",
+   "it": "Un 8086 con bus dati esterno a 8 bit, per usare componenti più economici: per questo IBM lo scelse per il PC del 1981, a 4,77 MHz. Quella scelta ha deciso la storia dell'informatica personale.",
+   "en": "An 8086 with an 8-bit external data bus, to use cheaper components: that is why IBM chose it for the 1981 PC, at 4.77 MHz. That choice decided the history of personal computing.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "m68000",
+   "nome": "Motorola 68000",
+   "prod": "Motorola",
+   "anno": 1979,
+   "bit": 16,
+   "arch": "68k",
+   "clock": "8 MHz",
+   "mhz": 8.0,
+   "transistor": 68000,
+   "processo": "3,5 µm HMOS",
+   "core": "1",
+   "zoccolo": "DIP-64",
+   "dmips": 1.4,
+   "dmips_nota": "a 8 MHz / at 8 MHz",
+   "usata_it": "Amiga 500/1000/2000, Atari ST, primo Macintosh, Sega Mega Drive, Neo Geo",
+   "usata_en": "Amiga 500/1000/2000, Atari ST, first Macintosh, Sega Mega Drive, Neo Geo",
+   "it": "Registri a 32 bit e bus dati a 16, con 16 MB di memoria indirizzabile in modo lineare, senza segmenti: una CPU da minicomputer in un chip. È il processore su cui è nato l'Amiga.",
+   "en": "32-bit registers and a 16-bit data bus, with 16 MB of linearly addressable memory and no segments: a minicomputer CPU on a chip. It is the processor the Amiga was born on.",
+   "difetti_it": "Dopo un errore di bus non può riprendere l'istruzione interrotta: niente memoria virtuale (risolto dal 68010). L'istruzione MOVE SR diventa privilegiata dal 68010 in poi, e alcuni vecchi programmi Amiga vanno in errore sulle CPU successive.",
+   "difetti_en": "After a bus error it cannot resume the interrupted instruction: no virtual memory (fixed by the 68010). MOVE from SR becomes privileged from the 68010 on, and some old Amiga programs crash on later CPUs."
+  },
+  {
+   "id": "mos6510",
+   "nome": "MOS 6510",
+   "prod": "MOS Technology",
+   "anno": 1982,
+   "bit": 8,
+   "arch": "6502",
+   "clock": "0,985 MHz (PAL)",
+   "mhz": 0.985,
+   "transistor": null,
+   "processo": "HMOS",
+   "core": "1",
+   "zoccolo": "DIP-40",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "Commodore 64",
+   "usata_en": "Commodore 64",
+   "it": "Un 6502 con una porta di I/O a 6 bit agli indirizzi $00 e $01: è con quella che il Commodore 64 commuta ROM, RAM e I/O nello stesso spazio di 64 KB e pilota il registratore a cassette. È una delle CPU più diffuse di sempre.",
+   "en": "A 6502 with a 6-bit I/O port at addresses $00 and $01: that is how the Commodore 64 switches ROM, RAM and I/O within the same 64 KB space and drives the tape recorder. One of the most widespread CPUs ever.",
+   "difetti_it": "Condivide i difetti e i codici non documentati del 6502 NMOS. Nel C64C fu sostituito dall'8500, funzionalmente identico.",
+   "difetti_en": "Shares the quirks and undocumented opcodes of the NMOS 6502. In the C64C it was replaced by the functionally identical 8500."
+  },
+  {
+   "id": "w65c816",
+   "nome": "WDC 65C816",
+   "prod": "Western Design Center",
+   "anno": 1983,
+   "bit": 16,
+   "arch": "65816",
+   "clock": "2,8–20 MHz",
+   "mhz": 2.8,
+   "transistor": null,
+   "processo": "CMOS",
+   "core": "1",
+   "zoccolo": "DIP-40",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "Apple IIGS, Super Nintendo (variante Ricoh), CMD SuperCPU per C64 e C128",
+   "usata_en": "Apple IIGS, Super Nintendo (Ricoh variant), CMD SuperCPU for C64 and C128",
+   "it": "L'erede a 16 bit del 6502, progettato da Bill Mensch: parte in emulazione 6502 e indirizza 16 MB. Nel mondo Commodore è il motore della SuperCPU a 20 MHz.",
+   "en": "The 16-bit heir of the 6502, designed by Bill Mensch: it starts in 6502 emulation and addresses 16 MB. In the Commodore world it powers the 20 MHz SuperCPU.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "mos7501",
+   "nome": "MOS 7501 / 8501",
+   "prod": "MOS Technology",
+   "anno": 1984,
+   "bit": 8,
+   "arch": "6502",
+   "clock": "0,89–1,77 MHz",
+   "mhz": 1.77,
+   "transistor": null,
+   "processo": "HMOS",
+   "core": "1",
+   "zoccolo": "DIP-40",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "Commodore 16, 116, Plus/4",
+   "usata_en": "Commodore 16, 116, Plus/4",
+   "it": "La CPU della serie 264: un 6502 con porta di I/O a 7 bit. Insieme al chip video TED raddoppia la velocità mentre viene disegnato il bordo dello schermo.",
+   "en": "The CPU of the 264 series: a 6502 with a 7-bit I/O port. Together with the TED video chip it doubles its speed while the screen border is being drawn.",
+   "difetti_it": "Nota per la fragilità: 7501 e 8501 sono tra i componenti che si guastano più spesso nelle macchine 264, insieme al TED. Raffreddarli è la prima precauzione consigliata.",
+   "difetti_en": "Known for fragility: the 7501 and 8501 are among the parts that fail most often in 264 machines, along with the TED. Cooling them is the first recommended precaution."
+  },
+  {
+   "id": "mos8502",
+   "nome": "MOS 8502",
+   "prod": "MOS Technology",
+   "anno": 1985,
+   "bit": 8,
+   "arch": "6502",
+   "clock": "1–2 MHz",
+   "mhz": 2.0,
+   "transistor": null,
+   "processo": "HMOS-II",
+   "core": "1",
+   "zoccolo": "DIP-40",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "Commodore 128, 128D",
+   "usata_en": "Commodore 128, 128D",
+   "it": "La CPU del Commodore 128: un 6510 capace di lavorare a 2 MHz. Nel C128 convive con uno Z80 per il CP/M.",
+   "en": "The CPU of the Commodore 128: a 6510 able to run at 2 MHz. In the C128 it lives alongside a Z80 for CP/M.",
+   "difetti_it": "A 2 MHz il chip video VIC-II non riesce più a generare l'immagine a 40 colonne: i programmi veloci usano lo schermo a 80 colonne del VDC oppure accelerano solo durante il bordo.",
+   "difetti_en": "At 2 MHz the VIC-II video chip can no longer generate the 40-column picture: fast programs use the VDC 80-column screen or speed up only during the border."
+  },
+  {
+   "id": "csg4510",
+   "nome": "CSG 4510",
+   "prod": "Commodore Semiconductor Group",
+   "anno": 1990,
+   "bit": 8,
+   "arch": "65CE02",
+   "clock": "1,02–3,54 MHz",
+   "mhz": 3.54,
+   "transistor": null,
+   "processo": "CMOS",
+   "core": "1",
+   "zoccolo": "PLCC-84",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "Commodore 65 (prototipi)",
+   "usata_en": "Commodore 65 (prototypes)",
+   "it": "Il processore del Commodore 65, mai arrivato nei negozi: un nucleo 65CE02 con due CIA e una UART nello stesso chip. Aggiunge il registro Z, lo stack a 16 bit, la pagina base rilocabile e un sistema di mappatura che porta la memoria indirizzabile a 1 MB.",
+   "en": "The processor of the Commodore 65, which never reached the shops: a 65CE02 core with two CIAs and a UART in the same chip. It adds the Z register, a 16-bit stack, a relocatable base page and a mapping system that brings addressable memory to 1 MB.",
+   "difetti_it": "Essendo CMOS non esegue i codici non documentati del 6502 NMOS: una parte del software C64 non funziona in modalità C64. Molte istruzioni durano un ciclo in meno rispetto al 6502, e questo altera le temporizzazioni scritte al ciclo.",
+   "difetti_en": "Being CMOS it does not run the undocumented opcodes of the NMOS 6502: part of the C64 software fails in C64 mode. Many instructions take one cycle less than on the 6502, which breaks cycle-exact timing."
+  },
+  {
+   "id": "i80286",
+   "nome": "Intel 80286",
+   "prod": "Intel",
+   "anno": 1982,
+   "bit": 16,
+   "arch": "x86",
+   "clock": "6–12 MHz",
+   "mhz": 12.0,
+   "transistor": 134000,
+   "processo": "1,5 µm",
+   "core": "1",
+   "zoccolo": "PLCC-68 / PGA-68",
+   "dmips": 1.28,
+   "dmips_nota": "a 12 MHz / at 12 MHz",
+   "usata_it": "IBM AT, Olivetti M28, Commodore PC 30/40",
+   "usata_en": "IBM AT, Olivetti M28, Commodore PC 30/40",
+   "it": "La CPU dell'IBM AT: introduce la modalità protetta e 16 MB di memoria.",
+   "en": "The CPU of the IBM AT: it introduces protected mode and 16 MB of memory.",
+   "difetti_it": "Una volta entrato in modalità protetta non può tornare in modalità reale senza un reset: sull'AT si usava il controller della tastiera per azzerare la CPU, un trucco lento che complicò OS/2 e Windows.",
+   "difetti_en": "Once in protected mode it cannot return to real mode without a reset: the AT used the keyboard controller to reset the CPU, a slow trick that complicated OS/2 and Windows."
+  },
+  {
+   "id": "m68020",
+   "nome": "Motorola 68020",
+   "prod": "Motorola",
+   "anno": 1984,
+   "bit": 32,
+   "arch": "68k",
+   "clock": "12–33 MHz",
+   "mhz": 16.0,
+   "transistor": 190000,
+   "processo": "2 µm HCMOS",
+   "core": "1",
+   "zoccolo": "PGA-114",
+   "dmips": 4.848,
+   "dmips_nota": "a 16 MHz / at 16 MHz",
+   "usata_it": "Amiga 1200 e CD32 (68EC020), Macintosh II, Sun-3",
+   "usata_en": "Amiga 1200 and CD32 (68EC020), Macintosh II, Sun-3",
+   "it": "Il primo 68000 interamente a 32 bit, con cache istruzioni da 256 byte e interfaccia per il coprocessore. L'Amiga 1200 e il CD32 montano la versione economica 68EC020 a 14 MHz.",
+   "en": "The first fully 32-bit 68000, with a 256-byte instruction cache and a coprocessor interface. The Amiga 1200 and CD32 use the low-cost 68EC020 at 14 MHz.",
+   "difetti_it": "Il 68EC020 ha solo 24 linee di indirizzo: 16 MB in tutto. Il software che nasconde dati negli 8 bit alti dei puntatori smette di funzionare sulle CPU con indirizzamento completo.",
+   "difetti_en": "The 68EC020 has only 24 address lines: 16 MB in all. Software that hides data in the top 8 bits of pointers stops working on CPUs with full addressing."
+  },
+  {
+   "id": "i80386",
+   "nome": "Intel 80386",
+   "prod": "Intel",
+   "anno": 1985,
+   "bit": 32,
+   "arch": "x86",
+   "clock": "16–33 MHz",
+   "mhz": 16.0,
+   "transistor": 275000,
+   "processo": "1,5 µm CMOS",
+   "core": "1",
+   "zoccolo": "PGA-132",
+   "dmips": 2.15,
+   "dmips_nota": "a 16 MHz / at 16 MHz",
+   "usata_it": "Compaq Deskpro 386, IBM PS/2 Model 80",
+   "usata_en": "Compaq Deskpro 386, IBM PS/2 Model 80",
+   "it": "Il primo x86 a 32 bit: paginazione, memoria piatta e modalità virtuale 8086. Fu Compaq, non IBM, a portarlo per prima sul mercato: il momento in cui lo standard PC sfuggì di mano a IBM. Su un 386 Linus Torvalds scrisse Linux.",
+   "en": "The first 32-bit x86: paging, flat memory and virtual 8086 mode. It was Compaq, not IBM, that brought it to market first: the moment the PC standard slipped out of IBM's hands. Linus Torvalds wrote Linux on a 386.",
+   "difetti_it": "I primi esemplari sbagliavano alcune moltiplicazioni a 32 bit: Intel marchiò i chip difettosi '16 BIT S/W ONLY' e quelli verificati con una doppia sigma (ΣΣ).",
+   "difetti_en": "Early units got some 32-bit multiplications wrong: Intel marked faulty chips '16 BIT S/W ONLY' and verified ones with a double sigma (ΣΣ)."
+  },
+  {
+   "id": "arm2",
+   "nome": "ARM2",
+   "prod": "Acorn",
+   "anno": 1986,
+   "bit": 32,
+   "arch": "ARM",
+   "clock": "8 MHz",
+   "mhz": 8.0,
+   "transistor": 30000,
+   "processo": "2 µm CMOS",
+   "core": "1",
+   "zoccolo": "PLCC-84",
+   "dmips": 4.0,
+   "dmips_nota": "a 8 MHz / at 8 MHz",
+   "usata_it": "Acorn Archimedes",
+   "usata_en": "Acorn Archimedes",
+   "it": "Progettato da Sophie Wilson e Steve Furber alla Acorn con una squadra minuscola: con circa 30.000 transistor batteva CPU dieci volte più complesse, consumando pochissimo. Da qui discende il processore di quasi ogni telefono del pianeta.",
+   "en": "Designed by Sophie Wilson and Steve Furber at Acorn with a tiny team: with about 30,000 transistors it beat CPUs ten times more complex, using very little power. The processor in almost every phone on the planet descends from it.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "m68030",
+   "nome": "Motorola 68030",
+   "prod": "Motorola",
+   "anno": 1987,
+   "bit": 32,
+   "arch": "68k",
+   "clock": "16–50 MHz",
+   "mhz": 25.0,
+   "transistor": 273000,
+   "processo": "1,3 µm",
+   "core": "1",
+   "zoccolo": "PGA-128",
+   "dmips": 18.0,
+   "dmips_nota": "a 50 MHz / at 50 MHz",
+   "usata_it": "Amiga 3000, Macintosh IIx e SE/30, Atari TT e Falcon, NeXT Computer",
+   "usata_en": "Amiga 3000, Macintosh IIx and SE/30, Atari TT and Falcon, NeXT Computer",
+   "it": "Un 68020 con MMU integrata e cache dati: rende pratica la memoria virtuale. È la CPU dell'Amiga 3000.",
+   "en": "A 68020 with a built-in MMU and a data cache: it makes virtual memory practical. It is the CPU of the Amiga 3000.",
+   "difetti_it": "Le versioni economiche 68EC030 non hanno la MMU: niente memoria virtuale né strumenti di debug come Enforcer su Amiga.",
+   "difetti_en": "The low-cost 68EC030 has no MMU: no virtual memory and no debugging tools such as Enforcer on the Amiga."
+  },
+  {
+   "id": "i80486",
+   "nome": "Intel 80486",
+   "prod": "Intel",
+   "anno": 1989,
+   "bit": 32,
+   "arch": "x86",
+   "clock": "25–50 MHz",
+   "mhz": 25.0,
+   "transistor": 1180235,
+   "processo": "1 µm CMOS",
+   "core": "1",
+   "zoccolo": "PGA-168",
+   "dmips": 8.7,
+   "dmips_nota": "a 25 MHz / at 25 MHz",
+   "usata_it": "PC degli anni 1990–1995",
+   "usata_en": "PCs of 1990–1995",
+   "it": "Il primo x86 con oltre un milione di transistor: coprocessore matematico e 8 KB di cache nello stesso chip, con una pipeline a cinque stadi.",
+   "en": "The first x86 with over a million transistors: maths coprocessor and 8 KB of cache in the same chip, with a five-stage pipeline.",
+   "difetti_it": "Il 486SX è un 486DX con il coprocessore disattivato; il 'coprocessore' 487SX venduto a parte è in realtà un 486DX completo che, inserito nel secondo zoccolo, spegne la CPU originale.",
+   "difetti_en": "The 486SX is a 486DX with the coprocessor disabled; the separately sold 487SX 'coprocessor' is really a full 486DX that, once in the second socket, switches off the original CPU."
+  },
+  {
+   "id": "m68040",
+   "nome": "Motorola 68040",
+   "prod": "Motorola",
+   "anno": 1990,
+   "bit": 32,
+   "arch": "68k",
+   "clock": "25–40 MHz",
+   "mhz": 25.0,
+   "transistor": 1200000,
+   "processo": "0,8 µm",
+   "core": "1",
+   "zoccolo": "PGA-179",
+   "dmips": 44.0,
+   "dmips_nota": "a 40 MHz / at 40 MHz",
+   "usata_it": "Amiga 4000/040, Macintosh Quadra, NeXTstation",
+   "usata_en": "Amiga 4000/040, Macintosh Quadra, NeXTstation",
+   "it": "Il primo 68k con FPU integrata e pipeline a sei stadi. Scalda molto: è il primo della famiglia a richiedere davvero un dissipatore.",
+   "en": "The first 68k with a built-in FPU and a six-stage pipeline. It runs hot: the first of the family that really needs a heatsink.",
+   "difetti_it": "Le versioni 68LC040 senza FPU hanno un difetto che impedisce di emulare correttamente il coprocessore via software. La FPU integrata non esegue in hardware le funzioni trascendenti del 68882: vanno emulate. Su Amiga serve la 68040.library, e i programmi con codice automodificante falliscono per via della cache.",
+   "difetti_en": "The FPU-less 68LC040 has a defect that prevents correct software emulation of the coprocessor. The built-in FPU does not run the 68882 transcendental functions in hardware: they must be emulated. On the Amiga the 68040.library is needed, and self-modifying programs fail because of the cache."
+  },
+  {
+   "id": "ppc601",
+   "nome": "PowerPC 601",
+   "prod": "IBM / Motorola",
+   "anno": 1993,
+   "bit": 32,
+   "arch": "PowerPC",
+   "clock": "50–120 MHz",
+   "mhz": 80.0,
+   "transistor": 2800000,
+   "processo": "0,6 µm",
+   "core": "1",
+   "zoccolo": "QFP-304",
+   "dmips": 157.7,
+   "dmips_nota": "a 80 MHz / at 80 MHz",
+   "usata_it": "Power Macintosh 6100/7100/8100",
+   "usata_en": "Power Macintosh 6100/7100/8100",
+   "it": "Il primo frutto dell'alleanza Apple-IBM-Motorola: una CPU RISC derivata dal POWER di IBM. Nei Power Macintosh un emulatore faceva girare il vecchio software 68k.",
+   "en": "The first product of the Apple-IBM-Motorola alliance: a RISC CPU derived from IBM POWER. In Power Macintoshes an emulator ran the old 68k software.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "pentium",
+   "nome": "Intel Pentium",
+   "prod": "Intel",
+   "anno": 1993,
+   "bit": 32,
+   "arch": "x86",
+   "clock": "60–200 MHz",
+   "mhz": 100.0,
+   "transistor": 3100000,
+   "processo": "0,8 µm BiCMOS",
+   "core": "1",
+   "zoccolo": "Socket 4 / 5 / 7",
+   "dmips": 188.0,
+   "dmips_nota": "a 100 MHz / at 100 MHz",
+   "usata_it": "PC degli anni 1994–1997",
+   "usata_en": "PCs of 1994–1997",
+   "it": "Il primo x86 superscalare: due istruzioni per ciclo e una FPU finalmente veloce. Si chiama Pentium e non 586 perché un tribunale stabilì che i numeri non si possono registrare come marchi.",
+   "en": "The first superscalar x86: two instructions per cycle and a fast FPU at last. It is called Pentium rather than 586 because a court ruled that numbers cannot be trademarked.",
+   "difetti_it": "Difetto FDIV (1994): cinque celle mancanti in una tabella del divisore davano risultati errati in rari casi, per esempio 4195835/3145727. Lo scoprì il matematico Thomas Nicely; il richiamo costò a Intel 475 milioni di dollari. Difetto F00F (1997): una sequenza di quattro byte bloccava la macchina da qualunque programma.",
+   "difetti_en": "FDIV bug (1994): five missing cells in a divider table gave wrong results in rare cases, for example 4195835/3145727. Mathematician Thomas Nicely found it; the recall cost Intel 475 million dollars. F00F bug (1997): a four-byte sequence could lock up the machine from any program."
+  },
+  {
+   "id": "m68060",
+   "nome": "Motorola 68060",
+   "prod": "Motorola",
+   "anno": 1994,
+   "bit": 32,
+   "arch": "68k",
+   "clock": "50–75 MHz",
+   "mhz": 50.0,
+   "transistor": 2500000,
+   "processo": "0,6 µm",
+   "core": "1",
+   "zoccolo": "PGA-206",
+   "dmips": 110.0,
+   "dmips_nota": "a 75 MHz / at 75 MHz",
+   "usata_it": "Schede acceleratrici Amiga (Cyberstorm, Blizzard), Amiga 4000T",
+   "usata_en": "Amiga accelerator boards (Cyberstorm, Blizzard), Amiga 4000T",
+   "it": "L'ultimo e più veloce della famiglia 68k: superscalare, con predizione dei salti. Arrivò quando Apple era già passata al PowerPC: visse soprattutto nelle schede acceleratrici per Amiga, dove è ancora oggi il sogno di ogni appassionato.",
+   "en": "The last and fastest of the 68k family: superscalar, with branch prediction. It arrived when Apple had already moved to PowerPC: it lived mostly in Amiga accelerator boards, where it is still every enthusiast's dream.",
+   "difetti_it": "Alcune istruzioni del 68020 non sono più in hardware (MOVEP, moltiplicazioni e divisioni a 64 bit, parte della FPU): vanno emulate dalla 68060.library, senza la quale molti programmi Amiga vanno in errore. Le prime revisioni di maschera hanno difetti corretti nelle successive.",
+   "difetti_en": "Some 68020 instructions are no longer in hardware (MOVEP, 64-bit multiply and divide, part of the FPU): they must be emulated by the 68060.library, without which many Amiga programs crash. Early mask revisions have errata fixed in later ones."
+  },
+  {
+   "id": "ppro",
+   "nome": "Intel Pentium Pro",
+   "prod": "Intel",
+   "anno": 1995,
+   "bit": 32,
+   "arch": "x86",
+   "clock": "150–200 MHz",
+   "mhz": 200.0,
+   "transistor": 5500000,
+   "processo": "0,35 µm",
+   "core": "1",
+   "zoccolo": "Socket 8",
+   "dmips": 541.0,
+   "dmips_nota": "a 200 MHz / at 200 MHz",
+   "usata_it": "Workstation e server 1996–1998",
+   "usata_en": "Workstations and servers 1996–1998",
+   "it": "L'architettura P6: esecuzione fuori ordine e traduzione delle istruzioni x86 in micro-operazioni. Da questo progetto discendono Pentium II, Pentium III, Pentium M e i Core.",
+   "en": "The P6 architecture: out-of-order execution and translation of x86 instructions into micro-operations. Pentium II, Pentium III, Pentium M and the Core line all descend from this design.",
+   "difetti_it": "Lento con il codice a 16 bit: con Windows 95, ancora pieno di codice a 16 bit, poteva andare peggio di un Pentium. Dava il meglio con Windows NT.",
+   "difetti_en": "Slow with 16-bit code: under Windows 95, still full of 16-bit code, it could do worse than a Pentium. It was at its best with Windows NT."
+  },
+  {
+   "id": "piii",
+   "nome": "Intel Pentium III",
+   "prod": "Intel",
+   "anno": 1999,
+   "bit": 32,
+   "arch": "x86",
+   "clock": "450 MHz – 1,4 GHz",
+   "mhz": 600.0,
+   "transistor": 9500000,
+   "processo": "0,25 µm",
+   "core": "1",
+   "zoccolo": "Slot 1 / Socket 370",
+   "dmips": 2054.0,
+   "dmips_nota": "a 600 MHz / at 600 MHz",
+   "usata_it": "PC degli anni 1999–2002",
+   "usata_en": "PCs of 1999–2002",
+   "it": "Porta le istruzioni SSE. Nel marzo 2000 perse per due giorni la corsa al gigahertz contro l'Athlon.",
+   "en": "It brings the SSE instructions. In March 2000 it lost the race to one gigahertz against the Athlon by two days.",
+   "difetti_it": "Il numero di serie del processore, leggibile dal software, sollevò proteste sulla riservatezza e fu abbandonato. Il modello a 1,13 GHz fu ritirato nel 2000 perché instabile.",
+   "difetti_en": "The processor serial number, readable by software, raised privacy protests and was dropped. The 1.13 GHz model was recalled in 2000 because it was unstable."
+  },
+  {
+   "id": "athlon",
+   "nome": "AMD Athlon",
+   "prod": "AMD",
+   "anno": 1999,
+   "bit": 32,
+   "arch": "x86",
+   "clock": "500 MHz – 1,4 GHz",
+   "mhz": 1200.0,
+   "transistor": 22000000,
+   "processo": "0,25 µm",
+   "core": "1",
+   "zoccolo": "Slot A / Socket A",
+   "dmips": 3561.0,
+   "dmips_nota": "a 1,2 GHz / at 1.2 GHz",
+   "usata_it": "PC degli anni 1999–2003",
+   "usata_en": "PCs of 1999–2003",
+   "it": "Il primo x86 a raggiungere 1 GHz, il 6 marzo 2000. Nella squadra di progetto lavoravano ingegneri arrivati dall'Alpha di DEC, di cui riprende il bus. Per la prima volta AMD era davanti a Intel.",
+   "en": "The first x86 to reach 1 GHz, on 6 March 2000. The design team included engineers from DEC's Alpha, whose bus it borrows. For the first time AMD was ahead of Intel.",
+   "difetti_it": "I modelli Socket A non avevano una protezione termica efficace: senza dissipatore si distruggevano in pochi secondi. Il nucleo scoperto si scheggiava facilmente montando il dissipatore.",
+   "difetti_en": "Socket A models had no effective thermal protection: without a heatsink they destroyed themselves in seconds. The exposed die chipped easily when fitting the cooler."
+  },
+  {
+   "id": "p4",
+   "nome": "Intel Pentium 4",
+   "prod": "Intel",
+   "anno": 2000,
+   "bit": 32,
+   "arch": "x86",
+   "clock": "1,3–3,8 GHz",
+   "mhz": 3200.0,
+   "transistor": 42000000,
+   "processo": "0,18 µm",
+   "core": "1",
+   "zoccolo": "Socket 423 / 478 / LGA775",
+   "dmips": 9726.0,
+   "dmips_nota": "Extreme Edition a 3,2 GHz / at 3.2 GHz",
+   "usata_it": "PC degli anni 2001–2006",
+   "usata_en": "PCs of 2001–2006",
+   "it": "Architettura NetBurst: una pipeline lunghissima per inseguire i gigahertz. Intel puntava a 10 GHz; si fermò a 3,8 perché consumi e calore crescevano più delle prestazioni. Introdusse SSE2 e l'Hyper-Threading.",
+   "en": "NetBurst architecture: a very long pipeline to chase gigahertz. Intel aimed at 10 GHz; it stopped at 3.8 because power and heat grew faster than performance. It introduced SSE2 and Hyper-Threading.",
+   "difetti_it": "Al lancio richiedeva le costose memorie RDRAM. I modelli Prescott a 90 nm scaldavano così tanto da meritarsi il soprannome 'PresHot'.",
+   "difetti_en": "At launch it required expensive RDRAM memory. The 90 nm Prescott models ran so hot they earned the nickname 'PresHot'."
+  },
+  {
+   "id": "athlon64",
+   "nome": "AMD Athlon 64",
+   "prod": "AMD",
+   "anno": 2003,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "1,8–2,8 GHz",
+   "mhz": 2000.0,
+   "transistor": 105900000,
+   "processo": "0,13 µm SOI",
+   "core": "1",
+   "zoccolo": "Socket 754 / 939",
+   "dmips": 12000.0,
+   "dmips_nota": "Athlon 64 FX-57 a 2,8 GHz / at 2.8 GHz",
+   "usata_it": "PC degli anni 2003–2007",
+   "usata_en": "PCs of 2003–2007",
+   "it": "La CPU che ha portato i 64 bit sui PC senza rompere la compatibilità: le istruzioni AMD64 sono quelle che ogni processore x86, Intel compresi, usa ancora oggi. Integra il controller della memoria e introduce il bit NX.",
+   "en": "The CPU that brought 64 bits to PCs without breaking compatibility: the AMD64 instructions are what every x86 processor, Intel's included, still uses today. It integrates the memory controller and introduces the NX bit.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "core2",
+   "nome": "Intel Core 2 Duo E6600",
+   "prod": "Intel",
+   "anno": 2006,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "2,4 GHz",
+   "mhz": 2400.0,
+   "transistor": 291000000,
+   "processo": "65 nm",
+   "core": "2",
+   "zoccolo": "LGA775",
+   "dmips": 27079.0,
+   "dmips_nota": "Core 2 Extreme X6800, 2 core, 2,93 GHz",
+   "usata_it": "PC degli anni 2006–2009",
+   "usata_en": "PCs of 2006–2009",
+   "it": "Il ritorno di Intel: abbandonato NetBurst, riparte dall'architettura del Pentium M sviluppata in Israele. Più veloce dei Pentium D consumando molto meno.",
+   "en": "Intel's comeback: NetBurst is abandoned and the design restarts from the Pentium M architecture developed in Israel. Faster than the Pentium D while using far less power.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "i7-920",
+   "nome": "Intel Core i7-920",
+   "prod": "Intel",
+   "anno": 2008,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "2,66 GHz",
+   "mhz": 2660.0,
+   "transistor": 731000000,
+   "processo": "45 nm",
+   "core": "4 core / 8 thread",
+   "zoccolo": "LGA1366",
+   "dmips": 82300.0,
+   "dmips_nota": "Core i7 920, 4 core",
+   "usata_it": "PC di fascia alta 2008–2011",
+   "usata_en": "High-end PCs 2008–2011",
+   "it": "Il primo Core i7 (Nehalem): controller della memoria integrato, ritorno dell'Hyper-Threading e Turbo Boost. Lo stepping D0 superava facilmente i 4 GHz in overclock.",
+   "en": "The first Core i7 (Nehalem): integrated memory controller, the return of Hyper-Threading, and Turbo Boost. The D0 stepping easily passed 4 GHz when overclocked.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "i7-2600k",
+   "nome": "Intel Core i7-2600K",
+   "prod": "Intel",
+   "anno": 2011,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "3,4 GHz",
+   "mhz": 3400.0,
+   "transistor": 1160000000,
+   "processo": "32 nm",
+   "core": "4 core / 8 thread",
+   "zoccolo": "LGA1155",
+   "dmips": 117160.0,
+   "dmips_nota": "4 core",
+   "usata_it": "PC di fascia alta 2011–2014",
+   "usata_en": "High-end PCs 2011–2014",
+   "it": "Sandy Bridge: una delle CPU più longeve di sempre. Introduce AVX e la grafica nello stesso chip, e in overclock raggiungeva 4,5–5 GHz ad aria. Molti l'hanno usata per dieci anni.",
+   "en": "Sandy Bridge: one of the longest-lived CPUs ever. It introduces AVX and on-chip graphics, and reached 4.5–5 GHz on air when overclocked. Many people used it for ten years.",
+   "difetti_it": "Le prime schede madri con chipset serie 6 (stepping B2) avevano un difetto alle porte SATA a 3 Gb/s, che degradavano col tempo: Intel le richiamò nel gennaio 2011 e le sostituì con lo stepping B3.",
+   "difetti_en": "The first motherboards with 6-series chipsets (B2 stepping) had a defect in the 3 Gb/s SATA ports, which degraded over time: Intel recalled them in January 2011 and replaced them with the B3 stepping."
+  },
+  {
+   "id": "fx-8350",
+   "nome": "AMD FX-8350",
+   "prod": "AMD",
+   "anno": 2012,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "4,0 GHz",
+   "mhz": 4000.0,
+   "transistor": 1200000000,
+   "processo": "32 nm SOI",
+   "core": "8 core (4 moduli)",
+   "zoccolo": "AM3+",
+   "dmips": 97125.0,
+   "dmips_nota": "8 core",
+   "usata_it": "PC economici da gioco 2012–2016",
+   "usata_en": "Budget gaming PCs 2012–2016",
+   "it": "Architettura a moduli: ogni coppia di core condivide una sola unità in virgola mobile. Veloce nei carichi molto paralleli, debole nel singolo thread.",
+   "en": "Module architecture: each pair of cores shares a single floating-point unit. Fast in heavily parallel loads, weak in single-thread work.",
+   "difetti_it": "La definizione di '8 core' portò a una causa collettiva negli Stati Uniti, chiusa da AMD nel 2019 con un accordo da 12,1 milioni di dollari.",
+   "difetti_en": "The '8 core' claim led to a class action in the United States, settled by AMD in 2019 for 12.1 million dollars."
+  },
+  {
+   "id": "ryzen-1800x",
+   "nome": "AMD Ryzen 7 1800X",
+   "prod": "AMD",
+   "anno": 2017,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "3,6 GHz",
+   "mhz": 3600.0,
+   "transistor": 4800000000,
+   "processo": "14 nm",
+   "core": "8 core / 16 thread",
+   "zoccolo": "AM4",
+   "dmips": 304510.0,
+   "dmips_nota": "8 core",
+   "usata_it": "PC di fascia alta 2017–2019",
+   "usata_en": "High-end PCs 2017–2019",
+   "it": "Il ritorno di AMD dopo anni difficili: l'architettura Zen esegue il 52% di istruzioni in più per ciclo rispetto alla generazione precedente e riporta la concorrenza sul mercato.",
+   "en": "AMD's comeback after hard years: the Zen architecture runs 52% more instructions per cycle than the previous generation and brings competition back to the market.",
+   "difetti_it": "Al lancio era schizzinoso con la RAM DDR4. Alcuni esemplari dei primi mesi del 2017 andavano in errore sotto compilazioni pesanti su Linux: AMD li sostituiva in garanzia.",
+   "difetti_en": "At launch it was picky about DDR4 memory. Some units from early 2017 crashed under heavy compilation on Linux: AMD replaced them under warranty."
+  },
+  {
+   "id": "m1",
+   "nome": "Apple M1",
+   "prod": "Apple",
+   "anno": 2020,
+   "bit": 64,
+   "arch": "ARM64",
+   "clock": "3,2 GHz",
+   "mhz": 3200.0,
+   "transistor": 16000000000,
+   "processo": "5 nm",
+   "core": "4 P + 4 E",
+   "zoccolo": "saldato / soldered",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "MacBook Air, MacBook Pro 13, Mac mini, iMac 24",
+   "usata_en": "MacBook Air, MacBook Pro 13, Mac mini, iMac 24",
+   "it": "Il primo chip Apple per Mac: architettura ARM, memoria unificata, quattro core veloci e quattro efficienti. Prestazioni da desktop con consumi da tablet: ha costretto il mondo x86 a ripensare l'efficienza.",
+   "en": "Apple's first chip for the Mac: ARM architecture, unified memory, four fast and four efficient cores. Desktop performance at tablet power: it forced the x86 world to rethink efficiency.",
+   "difetti_it": "Non esegue codice x86 in modo nativo: i programmi Intel passano dal traduttore Rosetta 2. SILICIO non può provarlo dal vivo: è presente solo come scheda storica.",
+   "difetti_en": "It does not run x86 code natively: Intel programs go through the Rosetta 2 translator. SILICIO cannot test it live: it is here only as a historical card."
+  },
+  {
+   "id": "ryzen-5950x",
+   "nome": "AMD Ryzen 9 5950X",
+   "prod": "AMD",
+   "anno": 2020,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "3,4 GHz (turbo 4,9)",
+   "mhz": 3400.0,
+   "transistor": null,
+   "processo": "7 nm",
+   "core": "16 core / 32 thread",
+   "zoccolo": "AM4",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "PC di fascia alta 2020–2023",
+   "usata_en": "High-end PCs 2020–2023",
+   "it": "Zen 3: con questa generazione AMD supera Intel anche nel singolo thread, per la prima volta dai tempi dell'Athlon 64.",
+   "en": "Zen 3: with this generation AMD overtakes Intel in single-thread performance too, for the first time since the Athlon 64.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "i9-12900k",
+   "nome": "Intel Core i9-12900K",
+   "prod": "Intel",
+   "anno": 2021,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "3,2 GHz (turbo 5,2)",
+   "mhz": 3200.0,
+   "transistor": null,
+   "processo": "Intel 7",
+   "core": "8 P + 8 E / 24 thread",
+   "zoccolo": "LGA1700",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "PC di fascia alta 2021–2023",
+   "usata_en": "High-end PCs 2021–2023",
+   "it": "Alder Lake: la prima architettura ibrida x86 per desktop, con core veloci (P) e core efficienti (E) coordinati dal Thread Director.",
+   "en": "Alder Lake: the first hybrid x86 architecture for desktops, with fast (P) and efficient (E) cores coordinated by Thread Director.",
+   "difetti_it": "I core P contenevano l'AVX-512, ma Intel lo fece disattivare e poi lo eliminò fisicamente, perché i core E non lo supportano. Al lancio alcuni giochi con protezione Denuvo non partivano. Il meccanismo di ritenzione LGA1700 può incurvare leggermente il processore.",
+   "difetti_en": "The P-cores contained AVX-512, but Intel had it disabled and later physically removed, because the E-cores do not support it. At launch some Denuvo-protected games would not start. The LGA1700 retention mechanism can slightly bend the processor."
+  },
+  {
+   "id": "ryzen-5800x3d",
+   "nome": "AMD Ryzen 7 5800X3D",
+   "prod": "AMD",
+   "anno": 2022,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "3,4 GHz (turbo 4,5)",
+   "mhz": 3400.0,
+   "transistor": null,
+   "processo": "7 nm",
+   "core": "8 core / 16 thread",
+   "zoccolo": "AM4",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "PC da gioco 2022–2025",
+   "usata_en": "Gaming PCs 2022–2025",
+   "it": "Il primo processore con 3D V-Cache: un secondo strato di silicio impilato porta la cache L3 a 96 MB. Nei giochi batteva CPU molto più costose ed è diventato l'aggiornamento definitivo per le schede AM4.",
+   "en": "The first processor with 3D V-Cache: a second stacked layer of silicon brings the L3 cache to 96 MB. In games it beat far more expensive CPUs and became the ultimate upgrade for AM4 boards.",
+   "difetti_it": "Niente overclock tradizionale: la tensione è limitata per proteggere lo strato di cache impilato.",
+   "difetti_en": "No traditional overclocking: voltage is limited to protect the stacked cache layer."
+  },
+  {
+   "id": "i9-14900k",
+   "nome": "Intel Core i9-14900K",
+   "prod": "Intel",
+   "anno": 2023,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "3,2 GHz (turbo 6,0)",
+   "mhz": 3200.0,
+   "transistor": null,
+   "processo": "Intel 7",
+   "core": "8 P + 16 E / 32 thread",
+   "zoccolo": "LGA1700",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "PC di fascia alta 2023–2025",
+   "usata_en": "High-end PCs 2023–2025",
+   "it": "Raptor Lake Refresh: 24 core e 6 GHz di turbo. Insieme al 13900K è protagonista del caso di instabilità più serio degli ultimi anni.",
+   "en": "Raptor Lake Refresh: 24 cores and a 6 GHz turbo. Together with the 13900K it is at the centre of the most serious instability case of recent years.",
+   "difetti_it": "Vmin Shift: tensioni troppo alte degradavano un circuito di clock, causando instabilità permanente. Intel ha corretto con i microcodici 0x125, 0x129 e 0x12B (2024) e 0x12F (2025) e ha esteso la garanzia; i chip già danneggiati vanno sostituiti.",
+   "difetti_en": "Vmin Shift: excessive voltages degraded a clock circuit, causing permanent instability. Intel fixed it with microcodes 0x125, 0x129 and 0x12B (2024) and 0x12F (2025) and extended the warranty; chips already damaged must be replaced."
+  },
+  {
+   "id": "ryzen-7800x3d",
+   "nome": "AMD Ryzen 7 7800X3D",
+   "prod": "AMD",
+   "anno": 2023,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "4,2 GHz (turbo 5,0)",
+   "mhz": 4200.0,
+   "transistor": null,
+   "processo": "5 nm",
+   "core": "8 core / 16 thread",
+   "zoccolo": "AM5",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "PC da gioco dal 2023",
+   "usata_en": "Gaming PCs since 2023",
+   "it": "Zen 4 con 3D V-Cache: per molti mesi la CPU da gioco di riferimento, con consumi contenuti.",
+   "en": "Zen 4 with 3D V-Cache: for many months the reference gaming CPU, with modest power draw.",
+   "difetti_it": "Nella primavera 2023 alcuni processori della serie 7000X3D si bruciarono insieme allo zoccolo per tensioni SoC troppo alte applicate da certe schede madri con i profili di memoria EXPO: AMD ha limitato la tensione SoC a 1,3 V con nuovi BIOS.",
+   "difetti_en": "In spring 2023 some 7000X3D processors burned out together with the socket because of excessive SoC voltages applied by certain motherboards with EXPO memory profiles: AMD capped SoC voltage at 1.3 V with new BIOSes."
+  },
+  {
+   "id": "ultra9-185h",
+   "nome": "Intel Core Ultra 9 185H",
+   "prod": "Intel",
+   "anno": 2023,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "2,3 GHz (turbo 5,1)",
+   "mhz": 2300.0,
+   "transistor": null,
+   "processo": "Intel 4",
+   "core": "6 P + 8 E + 2 LP-E / 22 thread",
+   "zoccolo": "saldato / soldered (BGA)",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "Portatili di fascia alta 2024",
+   "usata_en": "High-end laptops 2024",
+   "it": "Meteor Lake: il primo processore Intel costruito a 'piastrelle' prodotte con processi diversi e unite con la tecnologia Foveros. Aggiunge una NPU per l'intelligenza artificiale e due core a bassissimo consumo oltre ai P e agli E.",
+   "en": "Meteor Lake: the first Intel processor built from 'tiles' made on different processes and joined with Foveros technology. It adds an NPU for AI and two very low-power cores besides the P and E ones.",
+   "difetti_it": "",
+   "difetti_en": ""
+  },
+  {
+   "id": "ultra9-285k",
+   "nome": "Intel Core Ultra 9 285K",
+   "prod": "Intel",
+   "anno": 2024,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "3,7 GHz (turbo 5,7)",
+   "mhz": 3700.0,
+   "transistor": null,
+   "processo": "TSMC N3B",
+   "core": "8 P + 16 E / 24 thread",
+   "zoccolo": "LGA1851",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "PC di fascia alta dal 2024",
+   "usata_en": "High-end PCs since 2024",
+   "it": "Arrow Lake: il primo desktop Intel di punta prodotto in gran parte da TSMC. Rinuncia all'Hyper-Threading dopo oltre vent'anni e punta sull'efficienza.",
+   "en": "Arrow Lake: the first flagship Intel desktop chip made largely by TSMC. It drops Hyper-Threading after more than twenty years and focuses on efficiency.",
+   "difetti_it": "Al lancio le prestazioni nei giochi erano sotto le attese: Intel ha pubblicato correzioni tra dicembre 2024 e gennaio 2025, con nuovi BIOS e aggiornamenti di Windows 11 24H2.",
+   "difetti_en": "At launch gaming performance was below expectations: Intel released fixes between December 2024 and January 2025, with new BIOSes and Windows 11 24H2 updates."
+  },
+  {
+   "id": "ryzen-9950x",
+   "nome": "AMD Ryzen 9 9950X",
+   "prod": "AMD",
+   "anno": 2024,
+   "bit": 64,
+   "arch": "x86-64",
+   "clock": "4,3 GHz (turbo 5,7)",
+   "mhz": 4300.0,
+   "transistor": null,
+   "processo": "TSMC 4 nm",
+   "core": "16 core / 32 thread",
+   "zoccolo": "AM5",
+   "dmips": null,
+   "dmips_nota": "",
+   "usata_it": "PC di fascia alta dal 2024",
+   "usata_en": "High-end PCs since 2024",
+   "it": "Zen 5: percorso dati AVX-512 a 512 bit pieni sui modelli desktop e una parte iniziale della pipeline più larga.",
+   "en": "Zen 5: a full 512-bit AVX-512 data path on desktop models and a wider front end.",
+   "difetti_it": "Difetto RDSEED (AMD-SB-7055, 2025): le forme a 16 e 32 bit dell'istruzione possono restituire zero segnalando successo. Si corregge con il microcodice distribuito nei BIOS; SILICIO lo verifica dal vivo.",
+   "difetti_en": "RDSEED bug (AMD-SB-7055, 2025): the 16- and 32-bit forms of the instruction can return zero while signalling success. It is fixed by microcode shipped in BIOS updates; SILICIO checks it live."
+  }
+ ],
+ "famiglie": [
+  {
+   "id": "netburst",
+   "nome": "NetBurst (Pentium 4 / D)",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 15,
+   "modelli": [],
+   "anno": 2000,
+   "processo": "180–65 nm",
+   "zoccolo": "Socket 478 / LGA775",
+   "it": "L'architettura dei gigahertz: pipeline lunghissima, molto calore.",
+   "en": "The gigahertz architecture: very long pipeline, lots of heat."
+  },
+  {
+   "id": "core2",
+   "nome": "Core 2 (Merom / Penryn)",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     15,
+     15
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     23,
+     23
+    ],
+    [
+     29,
+     29
+    ]
+   ],
+   "anno": 2006,
+   "processo": "65–45 nm",
+   "zoccolo": "LGA775",
+   "it": "Il ritorno di Intel dopo NetBurst.",
+   "en": "Intel's comeback after NetBurst."
+  },
+  {
+   "id": "nehalem",
+   "nome": "Nehalem",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     26,
+     26
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     31,
+     31
+    ],
+    [
+     46,
+     46
+    ]
+   ],
+   "anno": 2008,
+   "processo": "45 nm",
+   "zoccolo": "LGA1366 / LGA1156",
+   "it": "Primo Core i7: controller di memoria integrato e ritorno dell'Hyper-Threading.",
+   "en": "First Core i7: integrated memory controller and the return of Hyper-Threading."
+  },
+  {
+   "id": "westmere",
+   "nome": "Westmere",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     37,
+     37
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     47,
+     47
+    ]
+   ],
+   "anno": 2010,
+   "processo": "32 nm",
+   "zoccolo": "LGA1366 / LGA1156",
+   "it": "Nehalem a 32 nm; introduce AES-NI.",
+   "en": "Nehalem at 32 nm; introduces AES-NI."
+  },
+  {
+   "id": "sandybridge",
+   "nome": "Sandy Bridge",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     42,
+     42
+    ],
+    [
+     45,
+     45
+    ]
+   ],
+   "anno": 2011,
+   "processo": "32 nm",
+   "zoccolo": "LGA1155 / LGA2011",
+   "it": "Introduce AVX. Una generazione dalla longevità leggendaria.",
+   "en": "Introduces AVX. A generation of legendary longevity."
+  },
+  {
+   "id": "ivybridge",
+   "nome": "Ivy Bridge",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     58,
+     58
+    ],
+    [
+     62,
+     62
+    ]
+   ],
+   "anno": 2012,
+   "processo": "22 nm",
+   "zoccolo": "LGA1155 / LGA2011",
+   "it": "Primi transistor Tri-Gate a 22 nm; introduce RDRAND e F16C.",
+   "en": "First 22 nm Tri-Gate transistors; introduces RDRAND and F16C."
+  },
+  {
+   "id": "haswell",
+   "nome": "Haswell",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     60,
+     60
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     70,
+     70
+    ]
+   ],
+   "anno": 2013,
+   "processo": "22 nm",
+   "zoccolo": "LGA1150 / LGA2011-3",
+   "it": "Introduce AVX2, FMA3 e BMI. Il TSX fu disattivato via microcodice per un difetto.",
+   "en": "Introduces AVX2, FMA3 and BMI. TSX was disabled by microcode because of a defect."
+  },
+  {
+   "id": "broadwell",
+   "nome": "Broadwell",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     61,
+     61
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     86,
+     86
+    ]
+   ],
+   "anno": 2014,
+   "processo": "14 nm",
+   "zoccolo": "LGA1150 / LGA2011-3",
+   "it": "Haswell a 14 nm; introduce ADX e RDSEED.",
+   "en": "Haswell at 14 nm; introduces ADX and RDSEED."
+  },
+  {
+   "id": "skylake",
+   "nome": "Skylake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     78,
+     78
+    ],
+    [
+     94,
+     94
+    ]
+   ],
+   "anno": 2015,
+   "processo": "14 nm",
+   "zoccolo": "LGA1151",
+   "it": "L'architettura che Intel ha riproposto, affinata, per cinque generazioni.",
+   "en": "The architecture Intel re-released, refined, for five generations."
+  },
+  {
+   "id": "skylakex",
+   "nome": "Skylake-X / Cascade Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     85,
+     85
+    ]
+   ],
+   "anno": 2017,
+   "processo": "14 nm",
+   "zoccolo": "LGA2066 / LGA3647",
+   "it": "Porta AVX-512 su desktop di fascia alta e server.",
+   "en": "Brings AVX-512 to high-end desktops and servers."
+  },
+  {
+   "id": "kabylake",
+   "nome": "Kaby Lake / Coffee Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     142,
+     142
+    ],
+    [
+     158,
+     158
+    ]
+   ],
+   "anno": 2016,
+   "processo": "14 nm",
+   "zoccolo": "LGA1151",
+   "it": "Affinamenti di Skylake: dal 2017 i Core i7 desktop passano da 4 a 6 e poi 8 core.",
+   "en": "Skylake refinements: from 2017 desktop Core i7 chips go from 4 to 6 and then 8 cores."
+  },
+  {
+   "id": "cometlake",
+   "nome": "Comet Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     165,
+     165
+    ],
+    [
+     166,
+     166
+    ]
+   ],
+   "anno": 2020,
+   "processo": "14 nm",
+   "zoccolo": "LGA1200",
+   "it": "L'ultima evoluzione di Skylake: fino a 10 core.",
+   "en": "The last evolution of Skylake: up to 10 cores."
+  },
+  {
+   "id": "icelake",
+   "nome": "Ice Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     125,
+     125
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     108,
+     108
+    ]
+   ],
+   "anno": 2019,
+   "processo": "10 nm",
+   "zoccolo": "BGA / LGA4189",
+   "it": "Primo vero progetto a 10 nm; porta AVX-512 sui portatili.",
+   "en": "First real 10 nm design; brings AVX-512 to laptops."
+  },
+  {
+   "id": "tigerlake",
+   "nome": "Tiger Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     140,
+     140
+    ],
+    [
+     141,
+     141
+    ]
+   ],
+   "anno": 2020,
+   "processo": "10 nm SuperFin",
+   "zoccolo": "BGA",
+   "it": "Portatili di undicesima generazione, con grafica Xe.",
+   "en": "11th-generation laptops, with Xe graphics."
+  },
+  {
+   "id": "rocketlake",
+   "nome": "Rocket Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     167,
+     167
+    ]
+   ],
+   "anno": 2021,
+   "processo": "14 nm",
+   "zoccolo": "LGA1200",
+   "it": "Un progetto a 10 nm riportato a 14 nm: l'ultimo desktop con AVX-512 prima dell'era ibrida.",
+   "en": "A 10 nm design backported to 14 nm: the last desktop with AVX-512 before the hybrid era."
+  },
+  {
+   "id": "alderlake",
+   "nome": "Alder Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     151,
+     151
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "anno": 2021,
+   "processo": "Intel 7",
+   "zoccolo": "LGA1700",
+   "it": "Prima architettura ibrida x86: core P e core E.",
+   "en": "First hybrid x86 architecture: P-cores and E-cores."
+  },
+  {
+   "id": "alderlaken",
+   "nome": "Alder Lake-N",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     190,
+     190
+    ]
+   ],
+   "anno": 2023,
+   "processo": "Intel 7",
+   "zoccolo": "BGA",
+   "it": "Solo core E: processori N95, N100 e simili per mini PC.",
+   "en": "E-cores only: N95, N100 and similar processors for mini PCs."
+  },
+  {
+   "id": "raptorlake",
+   "nome": "Raptor Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     183,
+     183
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     191,
+     191
+    ]
+   ],
+   "anno": 2022,
+   "processo": "Intel 7",
+   "zoccolo": "LGA1700",
+   "it": "Tredicesima e quattordicesima generazione: più core E e frequenze fino a 6 GHz.",
+   "en": "13th and 14th generation: more E-cores and frequencies up to 6 GHz."
+  },
+  {
+   "id": "sapphirerapids",
+   "nome": "Sapphire Rapids",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     143,
+     143
+    ]
+   ],
+   "anno": 2023,
+   "processo": "Intel 7",
+   "zoccolo": "LGA4677",
+   "it": "Xeon di quarta generazione: AVX-512 completo e acceleratori AMX.",
+   "en": "4th-generation Xeon: full AVX-512 and AMX accelerators."
+  },
+  {
+   "id": "emeraldrapids",
+   "nome": "Emerald Rapids",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     207,
+     207
+    ]
+   ],
+   "anno": 2023,
+   "processo": "Intel 7",
+   "zoccolo": "LGA4677",
+   "it": "Xeon di quinta generazione.",
+   "en": "5th-generation Xeon."
+  },
+  {
+   "id": "graniterapids",
+   "nome": "Granite Rapids",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     173,
+     173
+    ],
+    [
+     174,
+     174
+    ]
+   ],
+   "anno": 2024,
+   "processo": "Intel 3",
+   "zoccolo": "LGA4710 / LGA7529",
+   "it": "Xeon 6 con core P.",
+   "en": "Xeon 6 with P-cores."
+  },
+  {
+   "id": "meteorlake",
+   "nome": "Meteor Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     170,
+     170
+    ],
+    [
+     172,
+     172
+    ]
+   ],
+   "anno": 2023,
+   "processo": "Intel 4",
+   "zoccolo": "BGA",
+   "it": "Primo Core Ultra: costruzione a piastrelle e NPU integrata.",
+   "en": "First Core Ultra: tile construction and built-in NPU."
+  },
+  {
+   "id": "arrowlake",
+   "nome": "Arrow Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     197,
+     197
+    ],
+    [
+     198,
+     198
+    ],
+    [
+     181,
+     181
+    ]
+   ],
+   "anno": 2024,
+   "processo": "TSMC N3B",
+   "zoccolo": "LGA1851",
+   "it": "Core Ultra 200: niente Hyper-Threading, grande efficienza.",
+   "en": "Core Ultra 200: no Hyper-Threading, great efficiency."
+  },
+  {
+   "id": "lunarlake",
+   "nome": "Lunar Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     189,
+     189
+    ]
+   ],
+   "anno": 2024,
+   "processo": "TSMC N3B",
+   "zoccolo": "BGA",
+   "it": "Portatili a bassissimo consumo con memoria nel contenitore del processore.",
+   "en": "Very low-power laptops with memory in the processor package."
+  },
+  {
+   "id": "pantherlake",
+   "nome": "Panther Lake",
+   "prod": "Intel",
+   "vendor": "GenuineIntel",
+   "fam": 6,
+   "modelli": [
+    [
+     204,
+     204
+    ]
+   ],
+   "anno": 2025,
+   "processo": "Intel 18A",
+   "zoccolo": "BGA",
+   "it": "Primo processore sul processo Intel 18A.",
+   "en": "First processor on the Intel 18A process."
+  },
+  {
+   "id": "k8",
+   "nome": "K8 (Athlon 64 / Opteron)",
+   "prod": "AMD",
+   "vendor": "AuthenticAMD",
+   "fam": 15,
+   "modelli": [],
+   "anno": 2003,
+   "processo": "130–65 nm",
+   "zoccolo": "Socket 754 / 939 / AM2",
+   "it": "La famiglia che ha inventato l'x86 a 64 bit.",
+   "en": "The family that invented 64-bit x86."
+  },
+  {
+   "id": "k10",
+   "nome": "K10 (Phenom)",
+   "prod": "AMD",
+   "vendor": "AuthenticAMD",
+   "fam": 16,
+   "modelli": [],
+   "anno": 2007,
+   "processo": "65–45 nm",
+   "zoccolo": "AM2+ / AM3",
+   "it": "Phenom e Phenom II.",
+   "en": "Phenom and Phenom II."
+  },
+  {
+   "id": "bulldozer",
+   "nome": "Bulldozer / Piledriver / Steamroller / Excavator",
+   "prod": "AMD",
+   "vendor": "AuthenticAMD",
+   "fam": 21,
+   "modelli": [],
+   "anno": 2011,
+   "processo": "32–28 nm",
+   "zoccolo": "AM3+ / FM2",
+   "it": "Architettura a moduli con unità in virgola mobile condivisa.",
+   "en": "Module architecture with a shared floating-point unit."
+  },
+  {
+   "id": "jaguar",
+   "nome": "Jaguar / Puma",
+   "prod": "AMD",
+   "vendor": "AuthenticAMD",
+   "fam": 22,
+   "modelli": [],
+   "anno": 2013,
+   "processo": "28 nm",
+   "zoccolo": "AM1 / BGA",
+   "it": "Core a basso consumo, anche in PlayStation 4 e Xbox One.",
+   "en": "Low-power cores, also in PlayStation 4 and Xbox One."
+  },
+  {
+   "id": "zen1",
+   "nome": "Zen / Zen+",
+   "prod": "AMD",
+   "vendor": "AuthenticAMD",
+   "fam": 23,
+   "modelli": [
+    [
+     0,
+     47
+    ],
+    [
+     80,
+     95
+    ]
+   ],
+   "anno": 2017,
+   "processo": "14–12 nm",
+   "zoccolo": "AM4 / TR4",
+   "it": "Ryzen 1000 e 2000: il ritorno di AMD.",
+   "en": "Ryzen 1000 and 2000: AMD's comeback."
+  },
+  {
+   "id": "zen2",
+   "nome": "Zen 2",
+   "prod": "AMD",
+   "vendor": "AuthenticAMD",
+   "fam": 23,
+   "modelli": [
+    [
+     48,
+     79
+    ],
+    [
+     96,
+     127
+    ],
+    [
+     144,
+     145
+    ],
+    [
+     160,
+     175
+    ]
+   ],
+   "anno": 2019,
+   "processo": "7 nm",
+   "zoccolo": "AM4 / sTRX4",
+   "it": "Ryzen 3000 e 4000: costruzione a chiplet a 7 nm.",
+   "en": "Ryzen 3000 and 4000: 7 nm chiplet construction."
+  },
+  {
+   "id": "zen3",
+   "nome": "Zen 3 / Zen 3+",
+   "prod": "AMD",
+   "vendor": "AuthenticAMD",
+   "fam": 25,
+   "modelli": [
+    [
+     0,
+     15
+    ],
+    [
+     32,
+     95
+    ]
+   ],
+   "anno": 2020,
+   "processo": "7–6 nm",
+   "zoccolo": "AM4",
+   "it": "Ryzen 5000 e 6000: sorpasso nel singolo thread.",
+   "en": "Ryzen 5000 and 6000: the single-thread overtake."
+  },
+  {
+   "id": "zen4",
+   "nome": "Zen 4",
+   "prod": "AMD",
+   "vendor": "AuthenticAMD",
+   "fam": 25,
+   "modelli": [
+    [
+     16,
+     31
+    ],
+    [
+     96,
+     175
+    ]
+   ],
+   "anno": 2022,
+   "processo": "5–4 nm",
+   "zoccolo": "AM5",
+   "it": "Ryzen 7000 e 8000: DDR5, AM5 e AVX-512.",
+   "en": "Ryzen 7000 and 8000: DDR5, AM5 and AVX-512."
+  },
+  {
+   "id": "zen5",
+   "nome": "Zen 5",
+   "prod": "AMD",
+   "vendor": "AuthenticAMD",
+   "fam": 26,
+   "modelli": [
+    [
+     0,
+     47
+    ],
+    [
+     64,
+     79
+    ],
+    [
+     96,
+     127
+    ]
+   ],
+   "anno": 2024,
+   "processo": "4–3 nm",
+   "zoccolo": "AM5",
+   "it": "Ryzen 9000 e Ryzen AI 300.",
+   "en": "Ryzen 9000 and Ryzen AI 300."
+  }
+ ],
+ "errata": [
+  {
+   "id": "rpl_vmin",
+   "titolo_it": "Instabilità Vmin Shift (Raptor Lake)",
+   "titolo_en": "Vmin Shift instability (Raptor Lake)",
+   "anno": 2024,
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     183,
+     183
+    ]
+   ],
+   "ucode": [],
+   "ucode_min": 299,
+   "ucode_ok": 303,
+   "test": "",
+   "test_sempre": false,
+   "gravita": "alta",
+   "it": "Core di 13ª e 14ª generazione desktop da 65 W in su: tensioni troppo alte richieste dal microcodice degradano un circuito di clock e rendono la CPU instabile in modo permanente. Il microcodice 0x12B (settembre 2024) raccoglie le correzioni principali; lo 0x12F (2025) copre anche i sistemi accesi per giorni con carichi leggeri. Intel consiglia inoltre il profilo 'Intel Default Settings' nel BIOS. Il microcodice previene il danno, non lo ripara: una CPU già instabile va sostituita in garanzia.",
+   "en": "13th and 14th generation desktop Core chips of 65 W and above: excessive voltages requested by microcode degrade a clock circuit and make the CPU permanently unstable. Microcode 0x12B (September 2024) gathers the main fixes; 0x12F (2025) also covers systems left on for days under light loads. Intel also recommends the 'Intel Default Settings' BIOS profile. Microcode prevents the damage, it does not repair it: a CPU that is already unstable must be replaced under warranty.",
+   "fonte": "Intel, comunicati su Vmin Shift Instability (2024–2025)"
+  },
+  {
+   "id": "zenbleed",
+   "titolo_it": "Zenbleed (CVE-2023-20593)",
+   "titolo_en": "Zenbleed (CVE-2023-20593)",
+   "anno": 2023,
+   "vendor": "AuthenticAMD",
+   "fam": [
+    23
+   ],
+   "modelli": [
+    [
+     48,
+     79
+    ],
+    [
+     96,
+     127
+    ],
+    [
+     144,
+     145
+    ],
+    [
+     160,
+     175
+    ]
+   ],
+   "ucode": [
+    {
+     "modelli": [
+      48,
+      63
+     ],
+     "min": 137367674
+    },
+    {
+     "modelli": [
+      96,
+      103
+     ],
+     "min": 140509451
+    },
+    {
+     "modelli": [
+      104,
+      111
+     ],
+     "min": 140542213
+    },
+    {
+     "modelli": [
+      112,
+      127
+     ],
+     "min": 141561906
+    },
+    {
+     "modelli": [
+      160,
+      175
+     ],
+     "min": 144703496
+    }
+   ],
+   "ucode_min": null,
+   "ucode_ok": null,
+   "test": "",
+   "test_sempre": false,
+   "gravita": "alta",
+   "it": "Processori Zen 2: in condizioni particolari i registri vettoriali possono lasciar trapelare dati di altri programmi. Si corregge con il microcodice; in sua assenza Linux applica una contromisura software.",
+   "en": "Zen 2 processors: under specific conditions the vector registers can leak data from other programs. Fixed by microcode; without it Linux applies a software workaround.",
+   "fonte": "AMD-SB-7008; tabella del kernel Linux"
+  },
+  {
+   "id": "zen5_rdseed",
+   "titolo_it": "RDSEED restituisce zero (Zen 5)",
+   "titolo_en": "RDSEED returns zero (Zen 5)",
+   "anno": 2025,
+   "vendor": "AuthenticAMD",
+   "fam": [
+    26
+   ],
+   "modelli": [],
+   "ucode": [
+    {
+     "modelli": [
+      2,
+      2
+     ],
+     "min": 184557914
+    },
+    {
+     "modelli": [
+      17,
+      17
+     ],
+     "min": 185602132
+    }
+   ],
+   "ucode_min": null,
+   "ucode_ok": null,
+   "test": "rdseed32",
+   "test_sempre": false,
+   "gravita": "alta",
+   "it": "Sui processori Zen 5 le forme a 16 e 32 bit di RDSEED possono restituire zero segnalando successo, indebolendo la generazione di chiavi crittografiche. La forma a 64 bit non è coinvolta. Si corregge con il microcodice distribuito nei BIOS. SILICIO esegue 200.000 chiamate a 32 bit e conta gli zeri: più di uno è un'anomalia.",
+   "en": "On Zen 5 processors the 16- and 32-bit forms of RDSEED can return zero while signalling success, weakening cryptographic key generation. The 64-bit form is not affected. Fixed by microcode shipped in BIOS updates. SILICIO makes 200,000 32-bit calls and counts the zeros: more than one is an anomaly.",
+   "fonte": "AMD-SB-7055 (CVE-2025-62626); tabella del kernel Linux"
+  },
+  {
+   "id": "zen2_rdrand",
+   "titolo_it": "RDRAND restituisce sempre lo stesso valore (Ryzen 3000)",
+   "titolo_en": "RDRAND always returns the same value (Ryzen 3000)",
+   "anno": 2019,
+   "vendor": "AuthenticAMD",
+   "fam": [
+    23
+   ],
+   "modelli": [
+    [
+     112,
+     127
+    ]
+   ],
+   "ucode": [],
+   "ucode_min": null,
+   "ucode_ok": null,
+   "test": "rdrand32",
+   "test_sempre": false,
+   "gravita": "media",
+   "it": "Al lancio dei Ryzen 3000 l'istruzione RDRAND poteva restituire sempre 0xFFFFFFFF: alcune distribuzioni Linux non si avviavano e certi giochi non partivano. Corretto con un aggiornamento del BIOS nell'estate 2019. SILICIO chiama RDRAND 10.000 volte e conta i valori tutti a 1.",
+   "en": "At the Ryzen 3000 launch the RDRAND instruction could always return 0xFFFFFFFF: some Linux distributions would not boot and certain games would not start. Fixed by a BIOS update in summer 2019. SILICIO calls RDRAND 10,000 times and counts the all-ones values.",
+   "fonte": "AMD, aggiornamento AGESA 2019"
+  },
+  {
+   "id": "downfall",
+   "titolo_it": "Downfall / Gather Data Sampling (CVE-2022-40982)",
+   "titolo_en": "Downfall / Gather Data Sampling (CVE-2022-40982)",
+   "anno": 2023,
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     78,
+     78
+    ],
+    [
+     94,
+     94
+    ],
+    [
+     85,
+     85
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     165,
+     165
+    ],
+    [
+     166,
+     166
+    ],
+    [
+     125,
+     125
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     141,
+     141
+    ],
+    [
+     167,
+     167
+    ]
+   ],
+   "ucode": [],
+   "ucode_min": null,
+   "ucode_ok": null,
+   "test": "",
+   "test_sempre": false,
+   "gravita": "media",
+   "it": "Dalla sesta all'undicesima generazione Core: l'istruzione GATHER può rivelare dati di altri programmi. Corretto dal microcodice dell'agosto 2023, con un possibile calo di prestazioni nei programmi che usano molto AVX2 e AVX-512. Su Linux lo stato si legge nella tabella delle mitigazioni (gather_data_sampling).",
+   "en": "6th to 11th generation Core: the GATHER instruction can reveal data from other programs. Fixed by the August 2023 microcode, with a possible performance drop in programs that lean on AVX2 and AVX-512. On Linux the status shows in the mitigation table (gather_data_sampling).",
+   "fonte": "Intel INTEL-SA-00828"
+  },
+  {
+   "id": "reptar",
+   "titolo_it": "Reptar (CVE-2023-23583)",
+   "titolo_en": "Reptar (CVE-2023-23583)",
+   "anno": 2023,
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     125,
+     125
+    ],
+    [
+     126,
+     126
+    ],
+    [
+     106,
+     106
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     140,
+     140
+    ],
+    [
+     141,
+     141
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     151,
+     151
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     183,
+     183
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     191,
+     191
+    ],
+    [
+     143,
+     143
+    ]
+   ],
+   "ucode": [],
+   "ucode_min": null,
+   "ucode_ok": null,
+   "test": "",
+   "test_sempre": false,
+   "gravita": "media",
+   "it": "Dalla decima generazione in poi: una sequenza di prefissi ridondanti su REP MOVSB può mandare la CPU in uno stato imprevedibile. Corretto dal microcodice del novembre 2023.",
+   "en": "From the 10th generation on: a sequence of redundant prefixes on REP MOVSB can put the CPU in an unpredictable state. Fixed by the November 2023 microcode.",
+   "fonte": "Intel INTEL-SA-00950"
+  },
+  {
+   "id": "inception",
+   "titolo_it": "Inception / SRSO (CVE-2023-20569)",
+   "titolo_en": "Inception / SRSO (CVE-2023-20569)",
+   "anno": 2023,
+   "vendor": "AuthenticAMD",
+   "fam": [
+    23,
+    25
+   ],
+   "modelli": [],
+   "ucode": [],
+   "ucode_min": null,
+   "ucode_ok": null,
+   "test": "",
+   "test_sempre": false,
+   "gravita": "media",
+   "it": "Processori da Zen 1 a Zen 4: un attacco speculativo sugli indirizzi di ritorno. Si attenua con microcodice e sistema operativo aggiornati. Su Linux lo stato si legge nella tabella delle mitigazioni (spec_rstack_overflow).",
+   "en": "Zen 1 to Zen 4 processors: a speculative attack on return addresses. Mitigated by updated microcode and operating system. On Linux the status shows in the mitigation table (spec_rstack_overflow).",
+   "fonte": "AMD-SB-7005"
+  },
+  {
+   "id": "tsx_off",
+   "titolo_it": "TSX disattivato dal microcodice",
+   "titolo_en": "TSX disabled by microcode",
+   "anno": 2014,
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     60,
+     60
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     61,
+     61
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     94,
+     94
+    ],
+    [
+     142,
+     142
+    ],
+    [
+     158,
+     158
+    ],
+    [
+     165,
+     165
+    ],
+    [
+     166,
+     166
+    ]
+   ],
+   "ucode": [],
+   "ucode_min": null,
+   "ucode_ok": null,
+   "test": "tsx",
+   "test_sempre": false,
+   "gravita": "bassa",
+   "it": "Le istruzioni di memoria transazionale (TSX) hanno avuto difetti e falle: su Haswell e sui primi Broadwell furono disattivate nel 2014, e sulle generazioni da Skylake a Comet Lake un microcodice del 2021 le ha spente o forzate a fallire sempre. SILICIO prova 200 transazioni e riferisce quante si concludono.",
+   "en": "The transactional memory instructions (TSX) had defects and vulnerabilities: on Haswell and early Broadwell they were disabled in 2014, and on Skylake to Comet Lake a 2021 microcode turned them off or forced them to always abort. SILICIO tries 200 transactions and reports how many commit.",
+   "fonte": "Intel, errata HSW136 e deprecazione TSX 2021"
+  },
+  {
+   "id": "adl_avx512",
+   "titolo_it": "AVX-512 nascosto (Alder Lake)",
+   "titolo_en": "Hidden AVX-512 (Alder Lake)",
+   "anno": 2021,
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     151,
+     151
+    ],
+    [
+     154,
+     154
+    ]
+   ],
+   "ucode": [],
+   "ucode_min": null,
+   "ucode_ok": null,
+   "test": "",
+   "test_sempre": false,
+   "gravita": "bassa",
+   "it": "I core P dei primi Alder Lake contenevano l'AVX-512: con i core E disattivati e certi BIOS si poteva riaccendere. Intel lo ha poi bloccato via microcodice e infine eliminato fisicamente. La Prova di verità di SILICIO lo cerca comunque con la sonda delle istruzioni nascoste.",
+   "en": "The P-cores of early Alder Lake chips contained AVX-512: with E-cores disabled and certain BIOSes it could be switched back on. Intel later blocked it by microcode and finally removed it physically. SILICIO's Truth test still looks for it with the hidden-instruction probe.",
+   "fonte": "Intel, note di prodotto 2021–2022"
+  },
+  {
+   "id": "zen1_segv",
+   "titolo_it": "Errori sotto compilazione pesante (primi Ryzen 1000)",
+   "titolo_en": "Crashes under heavy compilation (early Ryzen 1000)",
+   "anno": 2017,
+   "vendor": "AuthenticAMD",
+   "fam": [
+    23
+   ],
+   "modelli": [
+    [
+     1,
+     1
+    ]
+   ],
+   "ucode": [],
+   "ucode_min": null,
+   "ucode_ok": null,
+   "test": "",
+   "test_sempre": false,
+   "gravita": "bassa",
+   "it": "Alcuni Ryzen 1000 prodotti nei primi mesi del 2017 andavano in errore durante compilazioni parallele molto pesanti su Linux. AMD sostituiva in garanzia gli esemplari coinvolti.",
+   "en": "Some Ryzen 1000 chips made in early 2017 crashed during very heavy parallel compilation on Linux. AMD replaced the affected units under warranty.",
+   "fonte": "AMD, 2017"
+  },
+  {
+   "id": "fdiv",
+   "titolo_it": "Difetto FDIV del Pentium",
+   "titolo_en": "Pentium FDIV bug",
+   "anno": 1994,
+   "vendor": "GenuineIntel",
+   "fam": [
+    5
+   ],
+   "modelli": [
+    [
+     1,
+     2
+    ]
+   ],
+   "ucode": [],
+   "ucode_min": null,
+   "ucode_ok": null,
+   "test": "fdiv",
+   "test_sempre": true,
+   "gravita": "storica",
+   "it": "I primi Pentium sbagliavano alcune divisioni in virgola mobile per cinque celle mancanti in una tabella. La prova classica: 4195835 diviso 3145727, poi moltiplicato per 3145727, deve ridare 4195835; il Pentium difettoso dava 4195579. SILICIO esegue questa divisione con le vere istruzioni x87 della tua CPU, come omaggio alla storia.",
+   "en": "Early Pentiums got some floating-point divisions wrong because of five missing cells in a table. The classic check: 4195835 divided by 3145727, then multiplied by 3145727, must give back 4195835; the flawed Pentium gave 4195579. SILICIO runs this division with your CPU's real x87 instructions, as a tribute to history.",
+   "fonte": "Thomas Nicely, 1994"
+  },
+  {
+   "id": "f00f",
+   "titolo_it": "Difetto F00F del Pentium",
+   "titolo_en": "Pentium F00F bug",
+   "anno": 1997,
+   "vendor": "GenuineIntel",
+   "fam": [
+    5
+   ],
+   "modelli": [],
+   "ucode": [],
+   "ucode_min": null,
+   "ucode_ok": null,
+   "test": "",
+   "test_sempre": false,
+   "gravita": "storica",
+   "it": "La sequenza di byte F0 0F C7 C8 bloccava completamente un Pentium, da qualunque programma e senza privilegi. Fu aggirato dai sistemi operativi. SILICIO non la esegue.",
+   "en": "The byte sequence F0 0F C7 C8 completely locked up a Pentium, from any program and without privileges. Operating systems worked around it. SILICIO does not run it.",
+   "fonte": "Intel, 1997"
+  }
+ ],
+ "compat": [
+  {
+   "id": "lga1700_bend",
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     151,
+     151
+    ],
+    [
+     183,
+     183
+    ],
+    [
+     191,
+     191
+    ]
+   ],
+   "tipo_it": "Raffreddamento",
+   "tipo_en": "Cooling",
+   "titolo_it": "Zoccolo LGA1700: processore che si incurva",
+   "titolo_en": "LGA1700 socket: the processor bends",
+   "it": "Il meccanismo di ritenzione preme al centro del processore e può incurvarlo leggermente, peggiorando il contatto con il dissipatore e alzando le temperature di alcuni gradi. Esistono telai di contatto di terze parti che lo evitano; montarli modifica la scheda madre e può incidere sulla garanzia.",
+   "en": "The retention mechanism presses on the middle of the processor and can bend it slightly, worsening cooler contact and raising temperatures by a few degrees. Third-party contact frames prevent it; fitting one modifies the motherboard and may affect the warranty."
+  },
+  {
+   "id": "hybrid_w10",
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     151,
+     151
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     183,
+     183
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     191,
+     191
+    ],
+    [
+     170,
+     170
+    ],
+    [
+     172,
+     172
+    ],
+    [
+     197,
+     197
+    ],
+    [
+     198,
+     198
+    ],
+    [
+     181,
+     181
+    ]
+   ],
+   "tipo_it": "Sistema operativo",
+   "tipo_en": "Operating system",
+   "titolo_it": "CPU ibride e Windows 10",
+   "titolo_en": "Hybrid CPUs and Windows 10",
+   "it": "Il Thread Director, che dice al sistema quali core usare per ogni compito, è sfruttato appieno solo da Windows 11 e dai kernel Linux recenti. Con Windows 10 i programmi possono finire sui core E e andare più piano del dovuto.",
+   "en": "Thread Director, which tells the system which cores to use for each task, is fully used only by Windows 11 and recent Linux kernels. On Windows 10 programs can land on E-cores and run slower than they should."
+  },
+  {
+   "id": "hybrid_drm",
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     151,
+     151
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     183,
+     183
+    ],
+    [
+     186,
+     186
+    ],
+    [
+     191,
+     191
+    ]
+   ],
+   "tipo_it": "Software",
+   "tipo_en": "Software",
+   "titolo_it": "CPU ibride e vecchi giochi protetti",
+   "titolo_en": "Hybrid CPUs and old protected games",
+   "it": "Al lancio di Alder Lake alcuni giochi con protezione Denuvo non partivano, perché scambiavano core P e core E per due computer diversi. Quasi tutti sono stati corretti; per i rari titoli rimasti molte schede madri offrono una modalità di compatibilità che sospende i core E.",
+   "en": "At the Alder Lake launch some Denuvo-protected games would not start, because they mistook P-cores and E-cores for two different computers. Almost all were fixed; for the few remaining titles many motherboards offer a compatibility mode that parks the E-cores."
+  },
+  {
+   "id": "rpl_bios",
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     183,
+     183
+    ]
+   ],
+   "tipo_it": "Scheda madre",
+   "tipo_en": "Motherboard",
+   "titolo_it": "Raptor Lake: usare il profilo Intel Default Settings",
+   "titolo_en": "Raptor Lake: use the Intel Default Settings profile",
+   "it": "Molte schede madri applicavano di fabbrica limiti di potenza e tensione oltre le specifiche Intel. Dopo il caso Vmin Shift i BIOS aggiornati propongono il profilo 'Intel Default Settings': è quello consigliato per la stabilità nel tempo.",
+   "en": "Many motherboards shipped with power and voltage limits beyond Intel's specifications. After the Vmin Shift case, updated BIOSes offer the 'Intel Default Settings' profile: it is the recommended one for long-term stability."
+  },
+  {
+   "id": "arl_fix",
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     197,
+     197
+    ],
+    [
+     198,
+     198
+    ]
+   ],
+   "tipo_it": "BIOS",
+   "tipo_en": "BIOS",
+   "titolo_it": "Arrow Lake: servono BIOS e Windows aggiornati",
+   "titolo_en": "Arrow Lake: updated BIOS and Windows needed",
+   "it": "Le prestazioni di lancio dei Core Ultra 200S erano penalizzate da problemi di BIOS e di sistema operativo. Per avere le prestazioni corrette servono un BIOS del 2025 e Windows 11 24H2 aggiornato.",
+   "en": "Launch performance of the Core Ultra 200S was held back by BIOS and operating system issues. Correct performance needs a 2025 BIOS and an updated Windows 11 24H2."
+  },
+  {
+   "id": "am4_zen3_bios",
+   "vendor": "AuthenticAMD",
+   "fam": [
+    25
+   ],
+   "modelli": [
+    [
+     32,
+     47
+    ],
+    [
+     80,
+     95
+    ]
+   ],
+   "tipo_it": "Scheda madre",
+   "tipo_en": "Motherboard",
+   "titolo_it": "Ryzen 5000 su schede AM4 più vecchie",
+   "titolo_en": "Ryzen 5000 on older AM4 boards",
+   "it": "Le schede con chipset serie 400 e 300 richiedono un aggiornamento del BIOS prima di montare un Ryzen 5000; per le serie 300 il supporto è arrivato solo nel 2022. Senza il BIOS giusto il computer non si avvia: va aggiornato con la vecchia CPU ancora montata, oppure con la funzione di aggiornamento senza processore, se la scheda la offre.",
+   "en": "Boards with 400- and 300-series chipsets need a BIOS update before fitting a Ryzen 5000; for the 300 series support arrived only in 2022. Without the right BIOS the computer will not start: update it with the old CPU still fitted, or with the CPU-less flashing feature if the board has one."
+  },
+  {
+   "id": "am4_usb",
+   "vendor": "AuthenticAMD",
+   "fam": [
+    23,
+    25
+   ],
+   "modelli": [
+    [
+     112,
+     127
+    ],
+    [
+     32,
+     47
+    ]
+   ],
+   "tipo_it": "Scheda madre",
+   "tipo_en": "Motherboard",
+   "titolo_it": "Disconnessioni USB su chipset serie 500",
+   "titolo_en": "USB dropouts on 500-series chipsets",
+   "it": "Nel 2021 molti utenti di schede B550 e X570 segnalarono periferiche USB che si scollegavano a intermittenza. AMD ha corretto con un aggiornamento del BIOS nella primavera 2021.",
+   "en": "In 2021 many B550 and X570 users reported USB devices disconnecting intermittently. AMD fixed it with a BIOS update in spring 2021."
+  },
+  {
+   "id": "ftpm",
+   "vendor": "AuthenticAMD",
+   "fam": [
+    23,
+    25
+   ],
+   "modelli": [],
+   "tipo_it": "BIOS",
+   "tipo_en": "BIOS",
+   "titolo_it": "Micro-scatti causati dal fTPM",
+   "titolo_en": "Stutter caused by fTPM",
+   "it": "Con il TPM firmware attivo, necessario per Windows 11, alcuni sistemi Ryzen avevano brevi blocchi di audio e video. Corretto con i BIOS distribuiti da metà 2022.",
+   "en": "With the firmware TPM enabled, as Windows 11 requires, some Ryzen systems had brief audio and video freezes. Fixed by BIOSes released from mid-2022."
+  },
+  {
+   "id": "zen1_ram",
+   "vendor": "AuthenticAMD",
+   "fam": [
+    23
+   ],
+   "modelli": [
+    [
+     0,
+     15
+    ]
+   ],
+   "tipo_it": "RAM",
+   "tipo_en": "RAM",
+   "titolo_it": "Ryzen 1000: memoria DDR4 schizzinosa",
+   "titolo_en": "Ryzen 1000: picky DDR4 memory",
+   "it": "La prima generazione Zen faticava a raggiungere le frequenze dichiarate di molti kit DDR4 oltre i 2933 MHz. I BIOS successivi hanno migliorato molto la situazione; i moduli con chip Samsung B-die erano i più affidabili.",
+   "en": "First-generation Zen struggled to reach the rated speed of many DDR4 kits above 2933 MHz. Later BIOSes improved things a lot; modules with Samsung B-die chips were the most reliable."
+  },
+  {
+   "id": "am5_soc",
+   "vendor": "AuthenticAMD",
+   "fam": [
+    25
+   ],
+   "modelli": [
+    [
+     96,
+     111
+    ]
+   ],
+   "tipo_it": "BIOS",
+   "tipo_en": "BIOS",
+   "titolo_it": "Ryzen 7000: tensione SoC e profili EXPO",
+   "titolo_en": "Ryzen 7000: SoC voltage and EXPO profiles",
+   "it": "Nella primavera 2023 alcuni Ryzen 7000X3D si bruciarono insieme allo zoccolo per tensioni SoC eccessive applicate con i profili di memoria EXPO. I BIOS da maggio 2023 limitano la tensione SoC a 1,3 V: è indispensabile averne uno aggiornato prima di attivare EXPO.",
+   "en": "In spring 2023 some Ryzen 7000X3D chips burned out together with the socket because of excessive SoC voltages applied with EXPO memory profiles. BIOSes from May 2023 cap SoC voltage at 1.3 V: an updated one is essential before enabling EXPO."
+  },
+  {
+   "id": "am5_training",
+   "vendor": "AuthenticAMD",
+   "fam": [
+    25,
+    26
+   ],
+   "modelli": [
+    [
+     16,
+     31
+    ],
+    [
+     64,
+     79
+    ],
+    [
+     96,
+     175
+    ]
+   ],
+   "tipo_it": "RAM",
+   "tipo_en": "RAM",
+   "titolo_it": "AM5: primo avvio lunghissimo",
+   "titolo_en": "AM5: very long first boot",
+   "it": "Sulle piattaforme AM5 il primo avvio dopo aver montato o cambiato la RAM DDR5 può restare a schermo nero anche per diversi minuti, mentre la scheda calibra la memoria. È normale. L'opzione 'Memory Context Restore' accorcia gli avvii successivi.",
+   "en": "On AM5 platforms the first boot after fitting or changing DDR5 memory can stay on a black screen for several minutes while the board trains the memory. This is normal. The 'Memory Context Restore' option shortens later boots."
+  },
+  {
+   "id": "am5_zen5_bios",
+   "vendor": "AuthenticAMD",
+   "fam": [
+    26
+   ],
+   "modelli": [
+    [
+     64,
+     79
+    ]
+   ],
+   "tipo_it": "Scheda madre",
+   "tipo_en": "Motherboard",
+   "titolo_it": "Ryzen 9000 su schede AM5 della prima ora",
+   "titolo_en": "Ryzen 9000 on early AM5 boards",
+   "it": "Le schede serie 600 richiedono un BIOS aggiornato (2024 o successivo) per riconoscere i Ryzen 9000. Nel 2025 sono stati segnalati guasti di Ryzen 9000X3D, soprattutto su alcune schede: i produttori hanno pubblicato BIOS correttivi, quindi conviene tenere il BIOS aggiornato.",
+   "en": "600-series boards need an updated BIOS (2024 or later) to recognise Ryzen 9000 chips. In 2025 failures of Ryzen 9000X3D chips were reported, mostly on certain boards: manufacturers released corrective BIOSes, so it pays to keep the BIOS up to date."
+  },
+  {
+   "id": "snb_sata",
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     42,
+     42
+    ]
+   ],
+   "tipo_it": "Scheda madre",
+   "tipo_en": "Motherboard",
+   "titolo_it": "Sandy Bridge: chipset serie 6 con SATA difettoso",
+   "titolo_en": "Sandy Bridge: 6-series chipset with faulty SATA",
+   "it": "Le schede madri prodotte fino a gennaio 2011 (chipset in stepping B2) hanno porte SATA a 3 Gb/s che degradano col tempo. Furono richiamate e sostituite con lo stepping B3. Comprando una scheda usata di quell'epoca conviene verificare lo stepping.",
+   "en": "Motherboards made until January 2011 (B2 stepping chipset) have 3 Gb/s SATA ports that degrade over time. They were recalled and replaced with the B3 stepping. When buying a used board from that period it is worth checking the stepping."
+  },
+  {
+   "id": "hsw_psu",
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     60,
+     60
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     70,
+     70
+    ]
+   ],
+   "tipo_it": "Alimentatore",
+   "tipo_en": "Power supply",
+   "titolo_it": "Haswell e vecchi alimentatori",
+   "titolo_en": "Haswell and old power supplies",
+   "it": "Negli stati di riposo profondo (C6/C7) Haswell assorbe così poca corrente che alcuni alimentatori più vecchi vanno in protezione e spengono il PC. Si risolve disattivando quegli stati nel BIOS o usando un alimentatore dichiarato compatibile.",
+   "en": "In deep sleep states (C6/C7) Haswell draws so little current that some older power supplies trip their protection and shut the PC down. The fix is to disable those states in the BIOS or use a power supply declared compatible."
+  },
+  {
+   "id": "skl_bend",
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     94,
+     94
+    ]
+   ],
+   "tipo_it": "Raffreddamento",
+   "tipo_en": "Cooling",
+   "titolo_it": "Skylake: substrato sottile e dissipatori pesanti",
+   "titolo_en": "Skylake: thin substrate and heavy coolers",
+   "it": "Il substrato dei processori Skylake è più sottile di quello delle generazioni precedenti: nel 2015 alcuni dissipatori con pressione di montaggio elevata li hanno piegati durante il trasporto. Conviene smontare i dissipatori pesanti prima di spedire o trasportare il PC.",
+   "en": "The substrate of Skylake processors is thinner than in earlier generations: in 2015 some coolers with high mounting pressure bent them in transit. It is wise to remove heavy coolers before shipping or moving the PC."
+  },
+  {
+   "id": "win11_old_intel",
+   "vendor": "GenuineIntel",
+   "fam": [
+    6
+   ],
+   "modelli": [
+    [
+     42,
+     42
+    ],
+    [
+     45,
+     45
+    ],
+    [
+     58,
+     58
+    ],
+    [
+     62,
+     62
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     61,
+     61
+    ],
+    [
+     71,
+     71
+    ],
+    [
+     79,
+     79
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     78,
+     78
+    ],
+    [
+     94,
+     94
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     31,
+     31
+    ],
+    [
+     46,
+     46
+    ],
+    [
+     37,
+     37
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     47,
+     47
+    ],
+    [
+     15,
+     15
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     23,
+     23
+    ],
+    [
+     29,
+     29
+    ]
+   ],
+   "tipo_it": "Sistema operativo",
+   "tipo_en": "Operating system",
+   "titolo_it": "Windows 11: CPU fuori dall'elenco ufficiale",
+   "titolo_en": "Windows 11: CPU not on the official list",
+   "it": "Questa generazione non è nell'elenco dei processori supportati da Windows 11, che parte in generale dall'ottava generazione Core. L'installazione è possibile solo con metodi non ufficiali e Microsoft non garantisce gli aggiornamenti.",
+   "en": "This generation is not on the list of processors supported by Windows 11, which generally starts from the 8th Core generation. Installation is possible only by unofficial methods and Microsoft does not guarantee updates."
+  },
+  {
+   "id": "win11_old_amd",
+   "vendor": "AuthenticAMD",
+   "fam": [
+    15,
+    16,
+    21,
+    22
+   ],
+   "modelli": [],
+   "tipo_it": "Sistema operativo",
+   "tipo_en": "Operating system",
+   "titolo_it": "Windows 11: CPU fuori dall'elenco ufficiale",
+   "titolo_en": "Windows 11: CPU not on the official list",
+   "it": "Questa generazione non è nell'elenco dei processori supportati da Windows 11, che per AMD parte in generale dai Ryzen 2000. L'installazione è possibile solo con metodi non ufficiali e Microsoft non garantisce gli aggiornamenti.",
+   "en": "This generation is not on the list of processors supported by Windows 11, which for AMD generally starts from Ryzen 2000. Installation is possible only by unofficial methods and Microsoft does not guarantee updates."
+  },
+  {
+   "id": "win11_zen1",
+   "vendor": "AuthenticAMD",
+   "fam": [
+    23
+   ],
+   "modelli": [
+    [
+     0,
+     7
+    ],
+    [
+     9,
+     23
+    ],
+    [
+     25,
+     47
+    ]
+   ],
+   "tipo_it": "Sistema operativo",
+   "tipo_en": "Operating system",
+   "titolo_it": "Windows 11: CPU fuori dall'elenco ufficiale",
+   "titolo_en": "Windows 11: CPU not on the official list",
+   "it": "I Ryzen di prima generazione non sono, in generale, nell'elenco dei processori supportati da Windows 11, che parte dai Ryzen 2000. L'installazione è possibile solo con metodi non ufficiali e Microsoft non garantisce gli aggiornamenti.",
+   "en": "First-generation Ryzen chips are generally not on the list of processors supported by Windows 11, which starts from Ryzen 2000. Installation is possible only by unofficial methods and Microsoft does not guarantee updates."
+  }
+ ],
+ "risultati": []
+}
