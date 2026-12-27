@@ -4,7 +4,7 @@ Archivio aggiornabile di **SILICIO, lo specialista della CPU**, programma CPRetr
 
 Il programma scarica `archivio.json` da qui quando si preme "Aggiorna dal web" nella sezione Archivio storico.
 
-## Contenuto della versione 1 (25 dicembre 2026)
+## Contenuto della versione 2 (27 dicembre 2026)
 
 - 44 schede storiche di CPU, dal 4004 a oggi
 - 34 generazioni riconosciute automaticamente
